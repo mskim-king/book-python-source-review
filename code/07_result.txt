@@ -1,0 +1,53 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+# 실행 위치: code 폴더 (cd code)
+
+$ python 07_try.py
+42 None
+0으로는 나눌 수 없습니다
+파일 없음: [Errno 2] No such file or directory: 'data/없는파일.csv'
+정리 끝
+7 → 7
+x → 건너뜀
+9 → 9
+
+$ python 07_debug.py
+  n = 80 total = 80
+  n = 90 total = 170
+  n = 100 total = 270
+  total = 270 count = 4
+평균: 67.5
+
+$ python 07_assert.py
+확인 통과
+막힘: 할인율은 0~1 사이여야 합니다
+
+$ python 07_review.py
+합계: 4700
+건너뜀: ['abc']
+
+$ bash 07_errors_demo.sh
+--- ① 겹친 함수 안에서 0으로 나눔
+시작
+Traceback (most recent call last):
+  File "…/code/07_trace_demo.py", line 14, in <module>
+    print(report([5, 0, 2]))
+          ~~~~~~^^^^^^^^^^^
+  File "…/code/07_trace_demo.py", line 9, in report
+    result.append(ratio(100, v))
+                  ~~~~~^^^^^^^^
+  File "…/code/07_trace_demo.py", line 3, in ratio
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero
+--- ② 오류가 나는 코드(소스 리뷰)
+Traceback (most recent call last):
+  File "…/code/07_review_bug.py", line 5, in <module>
+    total += int(text)
+             ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: '1,200'
+--- ③ assert가 실패함
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    assert add(2, 3) == 5, "2+3은 5여야 합니다"
+           ^^^^^^^^^^^^^^
+AssertionError: 2+3은 5여야 합니다
