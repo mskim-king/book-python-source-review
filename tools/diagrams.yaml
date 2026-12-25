@@ -2525,3 +2525,208 @@ diagrams:
       - { icon: "🚧", title: "안전 조건", desc: "*읽기만, 인터넷 없이*", ex: "이 책의 약속", color: red }
       - { icon: "✅", title: "다 된 기준", desc: "*손계산과 같음*", ex: "확인 가능한 문장", color: emerald }
     note: "*직접 실행한 결과*만 싣습니다"
+
+  # ───────────── 90장 부록 ─────────────
+
+  - file: p90-1-comic-syntax.png
+    kicker: 90-1 · 문법 한눈에 보기
+    layout: comic
+    columns: 2
+    title: "*문법 한눈에 보기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📖 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '문법이 *기억 안 나요*.'}
+      caption: 질문
+    - color: cyan
+      scene: 🗂️ 한 장
+      bubbles:
+      - {who: 🦊, side: right, text: '*한 파일*에 *모아* 뒀어. *찾아봐*.'}
+      caption: 모음
+    - color: emerald
+      scene: 🔢 쪽
+      bubbles:
+      - {who: 🦊, side: right, text: '*쪽 번호*로 *돌아가* 다시 읽어.'}
+      caption: 찾기
+    - color: violet
+      scene: ✅ 🐣
+      bubbles:
+      - {who: 🐣, side: left, text: '*외우지 않아도* 되겠네요.'}
+      caption: 안심
+
+  - file: p90-1-cards-syntax.png
+    kicker: 90-1 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*문법*을 한눈에"
+    subtitle: 90_syntax.py
+    cards:
+      - { icon: "🏷️", title: "변수·f-문자열", desc: "*이름 = 값*", ex: "02장", color: cyan }
+      - { icon: "🔀", title: "if·for·while", desc: "*판단과 반복*", ex: "03장", color: emerald }
+      - { icon: "📦", title: "리스트·딕셔너리", desc: "*묶어 담기*", ex: "04장", color: amber }
+      - { icon: "🧰", title: "함수·import", desc: "*def, import*", ex: "05장", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p90-2-comic-errors.png
+    kicker: 90-2 · 에러 메시지 모음
+    layout: comic
+    columns: 2
+    title: "*에러 메시지 모음* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🚨 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '이 *오류*는 *뭐*예요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📖 사전
+      bubbles:
+      - {who: 🦊, side: right, text: '*오류 이름*으로 *사전*에서 찾아.'}
+      caption: 사전
+    - color: red
+      scene: 🤫 틀림
+      bubbles:
+      - {who: 🦊, side: right, text: '*오류 없이 틀리는* 것도 *조심*해.'}
+      caption: 주의
+    - color: emerald
+      scene: 📝 메모
+      bubbles:
+      - {who: 🐣, side: left, text: '*만난 오류*는 *메모*해 둘게요.'}
+      caption: 습관
+
+  - file: p90-2-cards-errors.png
+    kicker: 90-2 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*에러 이름*의 갈래"
+    subtitle: 이 책에서 본 것
+    cards:
+      - { icon: "✍️", title: "문법", desc: "*SyntaxError*", ex: "IndentationError", color: red }
+      - { icon: "🔤", title: "이름·종류", desc: "*NameError, TypeError*", ex: "ValueError", color: amber }
+      - { icon: "📍", title: "없는 것", desc: "*IndexError, KeyError*", ex: "FileNotFoundError", color: cyan }
+      - { icon: "🧮", title: "계산·확인", desc: "*ZeroDivisionError*", ex: "AssertionError", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p90-3-comic-stdlib.png
+    kicker: 90-3 · 표준 라이브러리 찾아보기
+    layout: comic
+    columns: 2
+    title: "*표준 라이브러리 찾아보기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🧰 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '어떤 *모듈*이 *있는지* 어떻게 알아요?'}
+      caption: 질문
+    - color: cyan
+      scene: 🗺️ 표
+      bubbles:
+      - {who: 🦊, side: right, text: '이 책에서 쓴 건 *표*로 모았어.'}
+      caption: 지도
+    - color: emerald
+      scene: 📘 공식
+      bubbles:
+      - {who: 🦊, side: right, text: '*전체*는 *공식 문서*에서 찾아.'}
+      caption: 문서
+    - color: red
+      scene: 🔢 버전
+      bubbles:
+      - {who: 🐣, side: left, text: '*내 버전*과 *문서 버전*이 *다를 수* 있네요.'}
+      caption: 주의
+
+  - file: p90-3-cards-stdlib.png
+    kicker: 90-3 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*표준 라이브러리* 지도"
+    subtitle: 이 책에서 쓴 것
+    cards:
+      - { icon: "📁", title: "pathlib·shutil", desc: "*경로·복사*", ex: "06, 08장", color: cyan }
+      - { icon: "📊", title: "csv·json", desc: "*표·JSON*", ex: "06장", color: emerald }
+      - { icon: "📐", title: "statistics·collections", desc: "*통계·집계*", ex: "09장", color: amber }
+      - { icon: "🖥️", title: "argparse·sys", desc: "*명령줄·입출력*", ex: "10장", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p90-4-comic-checklist.png
+    kicker: 90-4 · 소스 리뷰 점검표
+    layout: comic
+    columns: 2
+    title: "*소스 리뷰 점검표* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📋 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '확인할 게 *너무 많아요*.'}
+      caption: 걱정
+    - color: cyan
+      scene: 1️⃣2️⃣3️⃣
+      bubbles:
+      - {who: 🦊, side: right, text: '*한 장*에 *모아* 뒀어. *위에서부터*.'}
+      caption: 점검표
+    - color: red
+      scene: 🗑️🔑📤
+      bubbles:
+      - {who: 🦊, side: right, text: '*삭제·키·전송*은 *꼭* 봐.'}
+      caption: 핵심
+    - color: emerald
+      scene: ✅ 메모
+      bubbles:
+      - {who: 🐣, side: left, text: '*체크하고 날짜*도 적을게요.'}
+      caption: 기록
+
+  - file: p90-4-flow-checklist.png
+    kicker: 90-4 · 순서
+    layout: flow
+    title: "*점검표*를 쓰는 순서"
+    subtitle: 새 코드를 만나면
+    steps:
+      - { icon: "📖", title: "읽기", desc: "*소스 리뷰 5걸음*", color: cyan, ex: "훑기에서 설명까지" }
+      - { icon: "🚨", title: "위험 보기", desc: "*원본·삭제·전송·키*", color: red, ex: "실행 전에" }
+      - { icon: "🧪", title: "시험", desc: "*정상·이상한 값*", color: amber, ex: "직접 계산 비교" }
+      - { icon: "📝", title: "기록", desc: "*체크와 날짜*", color: emerald, ex: "무엇을 고쳤나" }
+
+  - file: p90-5-comic-glossary.png
+    kicker: 90-5 · 용어집
+    layout: comic
+    columns: 2
+    title: "*용어집* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📚 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '용어가 *많아서* *헷갈려요*.'}
+      caption: 질문
+    - color: cyan
+      scene: 🔤 가나다
+      bubbles:
+      - {who: 🦊, side: right, text: '*가나다순*으로 *모아* 뒀어.'}
+      caption: 정리
+    - color: emerald
+      scene: 📍 쪽
+      bubbles:
+      - {who: 🦊, side: right, text: '*처음 나온 쪽*에 *설명*이 *제일 자세*해.'}
+      caption: 쪽
+    - color: violet
+      scene: 🗣️ ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*내 말*로 *설명*해 볼게요.'}
+      caption: 습관
+
+  - file: p90-5-cards-glossary.png
+    kicker: 90-5 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*용어*를 쉽게"
+    subtitle: 이 책의 핵심 용어
+    cards:
+      - { icon: "🔄", title: "변수·함수", desc: "*이름표와 묶음*", ex: "02, 05장", color: cyan }
+      - { icon: "📦", title: "리스트·딕셔너리", desc: "*담는 방법*", ex: "04장", color: emerald }
+      - { icon: "🚨", title: "예외·종료 코드", desc: "*오류와 신호*", ex: "07, 10장", color: red }
+      - { icon: "🔐", title: "환경 변수·API", desc: "*키와 호출*", ex: "10장", color: amber }
+    note: "*직접 실행한 결과*만 싣습니다"
