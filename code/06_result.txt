@@ -1,0 +1,78 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+# 실행 위치: code 폴더 (cd code)
+
+$ python 06_text.py
+'첫째 줄\n둘째 줄\n셋째 줄(덧붙임)\n'
+1 첫째 줄
+2 둘째 줄
+3 셋째 줄(덧붙임)
+
+$ python 06_csv.py
+{'product': '펜', 'qty': '10', 'price': '1200'}
+{'product': '노트', 'qty': '5', 'price': '3500'}
+{'product': '가방', 'qty': '1', 'price': '12000'}
+1월 매출: 41500
+month,total
+jan,41500
+
+
+$ python 06_json.py
+{
+  "title": "월간 보고",
+  "months": [
+    1,
+    2
+  ],
+  "ok": true,
+  "memo": null
+}
+[1, 2] <class 'bool'> None
+
+$ python 06_path.py
+data/sales_jan.csv
+sales_jan.csv sales_jan .csv data
+True False
+True True
+sales_feb.csv
+sales_jan.csv
+True
+
+$ python 06_review.py
+{'펜': 20400, '노트': 45500, '지우개': 10000, '가방': 12000}
+전체: 87900
+
+$ python 06_review_bug.py
+product,qty,price
+펜,10,1200
+노트,5,3500
+가방,1,12000
+
+
+$ bash 06_errors_demo.sh
+--- ① 없는 파일을 읽음
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    open("data/없는파일.csv", encoding="utf-8")
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/없는파일.csv'
+--- ② 깨진 JSON을 읽음
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    json.loads("{\"a\": 1,}")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Illegal trailing comma before end of object: line 1 column 8 (char 7)
+--- ③ 쉼표가 든 숫자 글자를 정수로
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    int("1,200")
+    ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '1,200'

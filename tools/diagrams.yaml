@@ -1194,3 +1194,205 @@ diagrams:
       - { icon: "📥", title: "import", desc: "*import discount*", color: amber, ex: "같은 폴더에서 찾음" }
       - { icon: "📞", title: "함수 호출", desc: "*apply_discount(12000, 0.1)*", color: emerald, ex: "값을 넘김" }
       - { icon: "📊", title: "결과", desc: "*10800*", color: violet, ex: "돌려받아 출력" }
+
+  # ───────────── 06장 파일과 데이터 ─────────────
+
+  - file: p06-1-comic-text.png
+    kicker: 06-1 · 텍스트 파일 읽고 쓰기
+    layout: comic
+    columns: 2
+    title: "*텍스트 파일 읽고 쓰기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📝 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '파이썬으로 *메모 파일*을 만들 수 있어요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📂 with
+      bubbles:
+      - {who: 🦊, side: right, text: '*with open*으로 열면 *자동으로 닫혀*.'}
+      caption: with
+    - color: red
+      scene: ✍️ w
+      bubbles:
+      - {who: 🦊, side: right, text: '*w*는 *기존 내용을 비워*. 조심!'}
+      caption: 주의
+    - color: emerald
+      scene: ➕ a
+      bubbles:
+      - {who: 🐣, side: left, text: '*덧붙이기*는 *a*군요.'}
+      caption: a
+
+  - file: p06-1-cards-text.png
+    kicker: 06-1 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*파일 모드* 세 가지"
+    subtitle: with open(경로, 모드)
+    cards:
+      - { icon: "👀", title: "r 읽기", desc: "*내용 읽기*", ex: "파일이 있어야 함", color: cyan }
+      - { icon: "✍️", title: "w 쓰기", desc: "*기존 내용 삭제*", ex: "새로 쓸 때만", color: red }
+      - { icon: "➕", title: "a 덧붙이기", desc: "*끝에 이어 쓰기*", ex: "기존 내용 유지", color: emerald }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p06-2-comic-csv.png
+    kicker: 06-2 · CSV 읽고 쓰기
+    layout: comic
+    columns: 2
+    title: "*CSV 읽고 쓰기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📊 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '*엑셀 표*를 파이썬으로 읽고 싶어요.'}
+      caption: 질문
+    - color: cyan
+      scene: 📄 csv
+      bubbles:
+      - {who: 🦊, side: right, text: '*CSV*로 저장하면 *DictReader*로 읽어.'}
+      caption: csv
+    - color: red
+      scene: 🔤 ⚠️
+      bubbles:
+      - {who: 🦊, side: right, text: '읽은 값은 *전부 글자*야. *int*로 바꿔.'}
+      caption: 주의
+    - color: emerald
+      scene: ✅ 41500
+      bubbles:
+      - {who: 🐣, side: left, text: '*41500*이 나왔어요!'}
+      caption: 성공
+
+  - file: p06-2-flow-csv.png
+    kicker: 06-2 · 순서
+    layout: flow
+    title: "*CSV 한 행*이 딕셔너리가 되는 과정"
+    subtitle: sales_jan.csv
+    steps:
+      - { icon: "📄", title: "파일 열기", desc: "*open(..., newline)*", color: cyan, ex: "읽기 모드" }
+      - { icon: "🏷️", title: "머리글", desc: "*product, qty, price*", color: amber, ex: "이름표가 됨" }
+      - { icon: "🧾", title: "한 행", desc: "*펜, 10, 1200*", color: emerald, ex: "딕셔너리로 읽힘" }
+      - { icon: "🔢", title: "숫자로", desc: "*int(...) 곱하기*", color: violet, ex: "글자를 숫자로" }
+
+  - file: p06-3-comic-json.png
+    kicker: 06-3 · JSON 다루기
+    layout: comic
+    columns: 2
+    title: "*JSON 다루기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: ⚙️ 💾
+      bubbles:
+      - {who: 🐣, side: left, text: '*설정*을 *파일로 저장*하고 싶어요.'}
+      caption: 질문
+    - color: cyan
+      scene: 🧾 json
+      bubbles:
+      - {who: 🦊, side: right, text: '*json.dump*로 쓰고 *json.load*로 읽어.'}
+      caption: json
+    - color: emerald
+      scene: ✅ ↔️
+      bubbles:
+      - {who: 🦊, side: right, text: '*True*는 *true*로 바뀌었다 돌아와.'}
+      caption: 변환
+    - color: red
+      scene: 🧷 ,}
+      bubbles:
+      - {who: 🐣, side: left, text: '*마지막 쉼표*는 *오류*네요.'}
+      caption: 주의
+
+  - file: p06-3-cards-json.png
+    kicker: 06-3 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*JSON 파일*로 저장하고 읽기"
+    subtitle: settings.json
+    cards:
+      - { icon: "💾", title: "dump", desc: "*자료 → 파일*", ex: "json.dump(자료, f)", color: cyan }
+      - { icon: "📖", title: "load", desc: "*파일 → 자료*", ex: "json.load(f)", color: emerald }
+      - { icon: "🔤", title: "한글", desc: "*그대로 저장*", ex: "ensure_ascii=False", color: amber }
+      - { icon: "📐", title: "보기 좋게", desc: "*들여쓰기*", ex: "indent=2", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p06-4-comic-path.png
+    kicker: 06-4 · 경로와 폴더
+    layout: comic
+    columns: 2
+    title: "*경로와 폴더* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🗺️ ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '*파일이 어디 있는지* 어떻게 알려줘요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📁 /
+      bubbles:
+      - {who: 🦊, side: right, text: '*Path*로 *폴더 / 파일*을 이어 붙여.'}
+      caption: Path
+    - color: emerald
+      scene: 🔍 glob
+      bubbles:
+      - {who: 🦊, side: right, text: '*glob*으로 *패턴이 맞는 파일*을 찾아.'}
+      caption: glob
+    - color: red
+      scene: 📍 ⚠️
+      bubbles:
+      - {who: 🐣, side: left, text: '*실행 위치*가 다르면 *못 찾는군요*.'}
+      caption: 주의
+
+  - file: p06-4-cards-path.png
+    kicker: 06-4 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*경로*의 조각"
+    subtitle: data/sales_jan.csv
+    cards:
+      - { icon: "🏷️", title: "name", desc: "*sales_jan.csv*", ex: "파일 이름", color: cyan }
+      - { icon: "🔖", title: "stem", desc: "*sales_jan*", ex: "확장자 뺀 이름", color: emerald }
+      - { icon: "🧩", title: "suffix", desc: "*.csv*", ex: "확장자", color: amber }
+      - { icon: "📁", title: "parent", desc: "*data*", ex: "들어 있는 폴더", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p06-5-comic-review.png
+    kicker: 06-5 · 소스 리뷰
+    layout: comic
+    columns: 2
+    title: "*소스 리뷰* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📑 1월만
+      bubbles:
+      - {who: 🐣, side: left, text: '합쳤는데 *1월 데이터만* 남았어요!'}
+      caption: 이상
+    - color: red
+      scene: ✍️ w 🔁
+      bubbles:
+      - {who: 🦊, side: right, text: '반복 *안에서* *w*로 열어 *매번 지웠어*.'}
+      caption: 원인
+    - color: cyan
+      scene: 📂 밖으로
+      bubbles:
+      - {who: 🦊, side: right, text: '*열기*를 *반복문 밖*으로 빼.'}
+      caption: 수정
+    - color: emerald
+      scene: ✅ 87900
+      bubbles:
+      - {who: 🐣, side: left, text: '*전체 87900*이 나왔어요!'}
+      caption: 성공
+
+  - file: p06-5-flow-review.png
+    kicker: 06-5 · 순서
+    layout: flow
+    title: "*매출 CSV 합치기*"
+    subtitle: 가상 데이터
+    steps:
+      - { icon: "🔍", title: "파일 찾기", desc: "*glob로 sales로 시작하는 CSV*", color: cyan, ex: "이름 순" }
+      - { icon: "📖", title: "읽기", desc: "*DictReader*", color: amber, ex: "원본은 읽기만" }
+      - { icon: "➕", title: "더하기", desc: "*totals 딕셔너리*", color: emerald, ex: "상품별 합계" }
+      - { icon: "💾", title: "새 파일로", desc: "*sales_all.csv*", color: violet, ex: "87900" }
