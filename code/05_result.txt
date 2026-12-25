@@ -1,0 +1,61 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+
+$ python code/05_def.py
+안녕하세요, 민수님
+7
+30
+출력: 안녕
+None
+
+$ python code/05_args.py
+1100
+1050
+1200
+10 30
+6
+
+$ python code/05_module.py
+4.0 3.141592653589793
+2.5
+2026-12-25 4
+[('가', 3)]
+폴더/파일.txt
+
+$ python code/05_scope.py
+1 0
+10
+1
+
+$ python code/discount.py
+직접 실행됨: 900
+
+$ python code/05_review.py
+10800
+14670
+16300
+
+$ python code/05_review_bug.py
+-108000
+
+$ bash code/05_errors_demo.sh
+--- ① 인자를 빠뜨림
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    print(add(1))
+          ~~~^^^
+TypeError: add() missing 1 required positional argument: 'b'
+--- ② 함수 안의 이름을 밖에서 씀
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    print(inner)
+          ^^^^^
+NameError: name 'inner' is not defined. Did you mean: 'iter'?
+--- ③ 값을 바꾸려다 이름이 꼬임
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    f()
+    ~^^
+  File "<string>", line 3, in f
+    n = n + 1
+        ^
+UnboundLocalError: cannot access local variable 'n' where it is not associated with a value
