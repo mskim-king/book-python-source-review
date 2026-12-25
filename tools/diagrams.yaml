@@ -2730,3 +2730,198 @@ diagrams:
       - { icon: "🚨", title: "예외·종료 코드", desc: "*오류와 신호*", ex: "07, 10장", color: red }
       - { icon: "🔐", title: "환경 변수·API", desc: "*키와 호출*", ex: "10장", color: amber }
     note: "*직접 실행한 결과*만 싣습니다"
+
+  # ───────────── 장 한눈에 보기 ─────────────
+
+  - file: p00-0-cards-map.png
+    kicker: 00장 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*읽는 방법을 먼저*"
+    subtitle: "안내"
+    cards:
+      - { icon: "🤝", title: "1. 약속 네 가지", desc: "*읽기 먼저·직접 실행*", ex: "안전하게", color: cyan }
+      - { icon: "🔍", title: "2. 소스 리뷰 5걸음", desc: "*훑기→읽기→결과→고치기→설명*", ex: "내 말로 설명", color: amber }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p01-0-cards-map.png
+    kicker: 01장 · 한눈에
+    layout: cards
+    columns: 4
+    title: "*실습할 환경 고르기*"
+    subtitle: "파이썬을 쓰는 길은 네 가지"
+    cards:
+      - { icon: "🗺️", title: "1. 방법 한눈에", desc: "*설치·노트북·클라우드·AI*", ex: "네 갈래", color: cyan }
+      - { icon: "⚖️", title: "2. 비교표", desc: "*설치·저장·보안·난이도*", ex: "기준 다섯", color: amber }
+      - { icon: "🧪", title: "3. 이 책의 환경", desc: "*Python 3.13.18·Linux*", ex: "실행한 곳", color: emerald }
+      - { icon: "💻", title: "4. 설치하기", desc: "*공식 문서로 확인*", ex: "확인 날짜 표시", color: violet }
+      - { icon: "✏️", title: "5. 편집기·실행", desc: "*터미널에서 python 파일*", ex: "실행 방법", color: cyan }
+      - { icon: "📦", title: "6. 가상환경", desc: "*프로젝트별 독립 폴더*", ex: "패키지 분리", color: amber }
+      - { icon: "🏢", title: "7. 회사 PC·보안", desc: "*관리자 권한 확인*", ex: "정책 먼저", color: red }
+      - { icon: "🆘", title: "8. 안 될 때", desc: "*마지막 줄이 이유*", ex: "오류 읽기", color: emerald }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p02-0-cards-map.png
+    kicker: 02장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*값을 담고 화면에 보이기*"
+    subtitle: "첫 코드"
+    cards:
+      - { icon: "🖨️", title: "1. print", desc: "*값을 화면에 보임*", ex: "결과 확인", color: cyan }
+      - { icon: "🏷️", title: "2. 변수", desc: "*이름 = 값은 담는다*", ex: "이름표", color: amber }
+      - { icon: "🔢", title: "3. 숫자 계산", desc: "*몫 // 나머지 %*", ex: "소수 오차", color: emerald }
+      - { icon: "🔤", title: "4. 문자열", desc: "*더하면 이어 붙임*", ex: "len으로 글자 수", color: violet }
+      - { icon: "🧐", title: "5. 소스 리뷰", desc: "*체질량지수 계산*", ex: "읽고 고치기", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p03-0-cards-map.png
+    kicker: 03장 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*조건과 반복*"
+    subtitle: "판단과 반복"
+    cards:
+      - { icon: "🔀", title: "1. if", desc: "*참일 때만 실행*", ex: "들여쓰기", color: cyan }
+      - { icon: "🔁", title: "2. for", desc: "*묶음 값마다 한 번*", ex: "range", color: amber }
+      - { icon: "⏳", title: "3. while", desc: "*조건이 참인 동안*", ex: "break로 멈춤", color: emerald }
+      - { icon: "🧐", title: "4. 소스 리뷰", desc: "*합계와 구구단*", ex: "읽고 고치기", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p04-0-cards-map.png
+    kicker: 04장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*값을 묶어서 담기*"
+    subtitle: "자료 구조"
+    cards:
+      - { icon: "📚", title: "1. 리스트", desc: "*번호는 0부터*", ex: "마지막은 -1", color: cyan }
+      - { icon: "🗂️", title: "2. 딕셔너리", desc: "*이름표로 꺼냄*", ex: "get으로 안전하게", color: amber }
+      - { icon: "🔒", title: "3. 튜플·집합", desc: "*바꿀 수 없음·중복 없음*", ex: "용도가 다름", color: emerald }
+      - { icon: "🪆", title: "4. 중첩 자료", desc: "*대괄호를 이어서*", ex: "JSON 모양", color: violet }
+      - { icon: "🧐", title: "5. 소스 리뷰", desc: "*장바구니 합계*", ex: "읽고 고치기", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p05-0-cards-map.png
+    kicker: 05장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*자주 쓰는 일에 이름 붙이기*"
+    subtitle: "함수와 모듈"
+    cards:
+      - { icon: "🧩", title: "1. 함수", desc: "*def와 return*", ex: "결과를 돌려줌", color: cyan }
+      - { icon: "🎛️", title: "2. 인자", desc: "*순서·이름·기본값*", ex: "생략 가능", color: amber }
+      - { icon: "📦", title: "3. import", desc: "*모듈을 가져옴*", ex: "표준 라이브러리", color: emerald }
+      - { icon: "🔭", title: "4. 변수 범위", desc: "*함수 안 이름은 따로*", ex: "흔한 실수", color: violet }
+      - { icon: "🧐", title: "5. 소스 리뷰", desc: "*할인 계산 모듈*", ex: "읽고 고치기", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p06-0-cards-map.png
+    kicker: 06장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*파일에서 읽고 쓰기*"
+    subtitle: "파일과 데이터"
+    cards:
+      - { icon: "📝", title: "1. 텍스트", desc: "*with open*", ex: "utf-8로 열기", color: cyan }
+      - { icon: "📊", title: "2. CSV", desc: "*DictReader*", ex: "이름표로 읽기", color: amber }
+      - { icon: "🧾", title: "3. JSON", desc: "*dump와 load*", ex: "자료를 파일로", color: emerald }
+      - { icon: "📁", title: "4. 경로", desc: "*Path로 이어 붙임*", ex: "glob으로 찾기", color: violet }
+      - { icon: "🧐", title: "5. 소스 리뷰", desc: "*매출 CSV 합계*", ex: "읽고 고치기", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p07-0-cards-map.png
+    kicker: 07장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*오류와 친해지기*"
+    subtitle: "오류와 디버깅"
+    cards:
+      - { icon: "🚨", title: "1. 메시지 읽기", desc: "*마지막 줄이 이유*", ex: "종류와 위치", color: red }
+      - { icon: "🛡️", title: "2. try·except", desc: "*오류가 나도 안내*", ex: "멈추지 않게", color: amber }
+      - { icon: "🔦", title: "3. print 디버깅", desc: "*값을 찍어 비교*", ex: "한 줄씩 의심", color: cyan }
+      - { icon: "✅", title: "4. assert", desc: "*참이어야 통과*", ex: "작은 확인 코드", color: emerald }
+      - { icon: "🧐", title: "5. 소스 리뷰", desc: "*오류 나는 코드*", ex: "읽고 고치기", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p08-0-cards-map.png
+    kicker: 08장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*반복 업무 자동화*"
+    subtitle: "안전하게"
+    cards:
+      - { icon: "🏷️", title: "1. 이름 정리", desc: "*먼저 표로 보여 줌*", ex: "미리 보기", color: cyan }
+      - { icon: "🗂️", title: "2. 폴더 정리", desc: "*확장자별로 복사*", ex: "원본은 그대로", color: amber }
+      - { icon: "🔗", title: "3. CSV 합치기", desc: "*머리글이 같은지*", ex: "다르면 멈춤", color: emerald }
+      - { icon: "📝", title: "4. 보고서", desc: "*큰 순서로 정렬*", ex: "텍스트로 출력", color: violet }
+      - { icon: "🛡️", title: "5. 안전수칙", desc: "*복사본·미리 보기*", ex: "덮어쓰기 금지", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p09-0-cards-map.png
+    kicker: 09장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*숫자를 요약하기*"
+    subtitle: "데이터 분석"
+    cards:
+      - { icon: "📈", title: "1. 요약 통계", desc: "*합계·평균·중앙값*", ex: "statistics", color: cyan }
+      - { icon: "🧮", title: "2. 집계", desc: "*그룹별로 더하기*", ex: "defaultdict", color: amber }
+      - { icon: "📋", title: "3. 표", desc: "*월 × 지역*", ex: "pandas 맛보기", color: emerald }
+      - { icon: "📊", title: "4. 글자 막대", desc: "*문자를 곱해서*", ex: "그래프 맛보기", color: violet }
+      - { icon: "🧐", title: "5. 소스 리뷰", desc: "*월별 매출 분석*", ex: "직접 계산 비교", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p10-0-cards-map.png
+    kicker: 10장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*AI가 쓰는 스크립트 읽기*"
+    subtitle: "스킬·에이전트"
+    cards:
+      - { icon: "📂", title: "1. 스킬 구조", desc: "*SKILL.md가 필수*", ex: "scripts 폴더", color: cyan }
+      - { icon: "⌨️", title: "2. 명령줄 인자", desc: "*argparse*", ex: "위치·옵션", color: amber }
+      - { icon: "🔌", title: "3. 입출력", desc: "*결과는 stdout*", ex: "로그는 stderr", color: emerald }
+      - { icon: "🌐", title: "4. API 호출", desc: "*요청→응답→오류*", ex: "키는 환경 변수", color: violet }
+      - { icon: "🧐", title: "5. 소스 리뷰", desc: "*스킬용 스크립트*", ex: "읽고 고치기", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p11-0-cards-map.png
+    kicker: 11장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*AI 코드 믿기 전에*"
+    subtitle: "점검하기"
+    cards:
+      - { icon: "💬", title: "1. 요청 틀", desc: "*목적·입력·출력*", ex: "조건·설명", color: cyan }
+      - { icon: "📋", title: "2. 점검표", desc: "*열 가지 확인*", ex: "빈 값 시험", color: amber }
+      - { icon: "🚨", title: "3. 위험 신호", desc: "*삭제·키·전송·실행*", ex: "실행하지 않고 읽기", color: red }
+      - { icon: "🔁", title: "4. 전후 비교", desc: "*같은 입력으로*", ex: "diff 읽기", color: emerald }
+      - { icon: "🧐", title: "5. 소스 리뷰", desc: "*AI 정리 스크립트*", ex: "복사·미리 보기로 수정", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p12-0-cards-map.png
+    kicker: 12장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*공부를 이어 가기*"
+    subtitle: "다음 단계"
+    cards:
+      - { icon: "📸", title: "1. 깃", desc: "*add와 commit*", ex: "gitignore로 보호", color: cyan }
+      - { icon: "📋", title: "2. requirements", desc: "*이름==버전*", ex: "설치 없이 확인", color: amber }
+      - { icon: "🚀", title: "3. 작은 프로젝트", desc: "*카드 여섯 칸*", ex: "4주 계획", color: emerald }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p90-0-cards-map.png
+    kicker: 90장 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*찾아보는 쪽*"
+    subtitle: "부록"
+    cards:
+      - { icon: "📖", title: "1. 문법", desc: "*한 파일에 모음*", ex: "처음 나온 쪽", color: cyan }
+      - { icon: "🚨", title: "2. 에러 모음", desc: "*실제로 본 메시지*", ex: "먼저 확인할 것", color: red }
+      - { icon: "🧰", title: "3. 표준 라이브러리", desc: "*이 책에서 쓴 모듈*", ex: "공식 문서", color: amber }
+      - { icon: "📋", title: "4. 점검표", desc: "*읽기·AI·자동화*", ex: "체크하고 날짜", color: emerald }
+      - { icon: "🔤", title: "5. 용어집", desc: "*가나다순*", ex: "처음 나온 쪽", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
