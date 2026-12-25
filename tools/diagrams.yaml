@@ -2402,3 +2402,126 @@ diagrams:
       - { icon: "📖", title: "한 줄씩", desc: "*무슨 일을 하나*", color: cyan, ex: "질문 목록" }
       - { icon: "🔧", title: "안전하게 고치기", desc: "*복사·미리 보기*", color: amber, ex: "지우기·전송 제거" }
       - { icon: "👀", title: "미리 보기", desc: "*복사 0개*", color: emerald, ex: "그다음 --apply" }
+
+  # ───────────── 12장 다음 단계로 ─────────────
+
+  - file: p12-1-comic-git.png
+    kicker: 12-1 · 깃허브로 코드 관리하기
+    layout: comic
+    columns: 2
+    title: "*깃허브로 코드 관리하기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 💾 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '고치다가 *망치면* *되돌릴 수* 있나요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📸 commit
+      bubbles:
+      - {who: 🦊, side: right, text: '*깃*으로 *저장할 때마다* *기록*을 남겨.'}
+      caption: 깃
+    - color: red
+      scene: 🔑 🙈
+      bubbles:
+      - {who: 🦊, side: right, text: '*.gitignore*에 *.env*를 꼭 적어 둬.'}
+      caption: 보호
+    - color: emerald
+      scene: 🌐 ⚠️
+      bubbles:
+      - {who: 🐣, side: left, text: '*올리기 전*에 *키·개인정보*부터 볼게요.'}
+      caption: 주의
+
+  - file: p12-1-flow-git.png
+    kicker: 12-1 · 순서
+    layout: flow
+    title: "*저장하는 흐름*"
+    subtitle: git add → commit
+    steps:
+      - { icon: "✏️", title: "고치기", desc: "*hello.py*", color: cyan, ex: "파일을 바꿈" }
+      - { icon: "🔍", title: "diff", desc: "*바뀐 줄 확인*", color: amber, ex: "- 와 +" }
+      - { icon: "📸", title: "add·commit", desc: "*저장*", color: emerald, ex: "메시지와 함께" }
+      - { icon: "📜", title: "log", desc: "*기록 보기*", color: violet, ex: "저장 번호" }
+
+  - file: p12-2-comic-packages.png
+    kicker: 12-2 · 패키지와 requirements 정리
+    layout: comic
+    columns: 2
+    title: "*패키지와 requirements 정리* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📋 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '다른 컴퓨터에서도 *똑같이* 돌리려면요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📄 ==
+      bubbles:
+      - {who: 🦊, side: right, text: '*requirements.txt*에 *패키지==버전*을 적어.'}
+      caption: 목록
+    - color: emerald
+      scene: 🔍 확인
+      bubbles:
+      - {who: 🦊, side: right, text: '*설치 여부*는 *설치 없이* 확인해.'}
+      caption: 확인
+    - color: red
+      scene: 📦 ⚠️
+      bubbles:
+      - {who: 🐣, side: left, text: '*설치*는 *출처 확인* 후 *가상환경*에서요.'}
+      caption: 주의
+
+  - file: p12-2-flow-packages.png
+    kicker: 12-2 · 순서
+    layout: flow
+    title: "*requirements* 확인 순서"
+    subtitle: 12_req_check.py
+    steps:
+      - { icon: "📄", title: "목록 읽기", desc: "*이름==버전*", color: cyan, ex: "# 줄은 건너뜀" }
+      - { icon: "✂️", title: "나누기", desc: "*partition*", color: amber, ex: "이름 / 버전" }
+      - { icon: "🔍", title: "설치 확인", desc: "*metadata.version*", color: emerald, ex: "없으면 안내" }
+      - { icon: "⚖️", title: "버전 비교", desc: "*같음 / 다름*", color: violet, ex: "설치는 하지 않음" }
+
+  - file: p12-3-comic-habit.png
+    kicker: 12-3 · 작은 프로젝트로 공부 이어 가기
+    layout: comic
+    columns: 2
+    title: "*작은 프로젝트로 공부 이어 가기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🚀 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '배운 걸 *어떻게* 이어 가죠?'}
+      caption: 질문
+    - color: cyan
+      scene: 🃏 카드
+      bubbles:
+      - {who: 🦊, side: right, text: '*작은 프로젝트* 하나를 *카드*로 시작해.'}
+      caption: 카드
+    - color: emerald
+      scene: 📅 4주
+      bubbles:
+      - {who: 🦊, side: right, text: '*읽기 → 고치기 → 설명*을 *반복*해.'}
+      caption: 습관
+    - color: violet
+      scene: ✅ 기준
+      bubbles:
+      - {who: 🐣, side: left, text: '*다 됐다는 기준*을 *먼저* 정할게요.'}
+      caption: 기준
+
+  - file: p12-3-cards-habit.png
+    kicker: 12-3 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*프로젝트 카드*의 칸"
+    subtitle: 12_project_card.py
+    cards:
+      - { icon: "🏷️", title: "이름", desc: "*한 줄로*", ex: "작게 시작", color: cyan }
+      - { icon: "📥", title: "입력", desc: "*가짜 CSV*", ex: "실제 개인정보 없이", color: emerald }
+      - { icon: "📤", title: "출력", desc: "*화면 출력*", ex: "파일은 나중에", color: amber }
+      - { icon: "🧰", title: "쓸 도구", desc: "*표준 라이브러리*", ex: "필요할 때 외부 패키지", color: violet }
+      - { icon: "🚧", title: "안전 조건", desc: "*읽기만, 인터넷 없이*", ex: "이 책의 약속", color: red }
+      - { icon: "✅", title: "다 된 기준", desc: "*손계산과 같음*", ex: "확인 가능한 문장", color: emerald }
+    note: "*직접 실행한 결과*만 싣습니다"

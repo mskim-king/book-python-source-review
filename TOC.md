@@ -71,3 +71,7 @@
   - [11-3. 위험한 코드 알아보기: 삭제·키·외부 전송](pages/11-3-risky.md)
   - [11-4. AI 코드 고쳐 보기: 전후 비교](pages/11-4-compare.md)
   - [11-5. 소스 리뷰: AI가 쓴 코드 점검하기](pages/11-5-review.md)
+- [12. 다음 단계로](pages/12-next.md)
+  - [12-1. 깃허브로 코드 관리하기](pages/12-1-git.md)
+  - [12-2. 패키지와 requirements 정리](pages/12-2-packages.md)
+  - [12-3. 작은 프로젝트로 공부 이어 가기](pages/12-3-habit.md)

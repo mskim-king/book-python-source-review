@@ -1,0 +1,33 @@
+# 실행 환경: Python 3.13.18, Linux, git version 2.43.0 (2026-12-25)
+# 실행 위치: code 폴더 (cd code)
+
+$ bash 12_git_demo.sh
+$ git status --short
+?? .gitignore
+?? hello.py
+$ git add hello.py .gitignore
+$ git commit -m "첫 번째 저장"
+$ git status --short   (.env 는 목록에 나오지 않음)
+$ git diff
+diff --git a/hello.py b/hello.py
+index 07c0443..ece5da3 100644
+--- a/hello.py
++++ b/hello.py
+@@ -1 +1 @@
+-print("안녕하세요")
++print("안녕하세요, 파이썬")
+$ git log --oneline
+0b3ad6c 인사말 고침
+b0e0489 첫 번째 저장
+
+$ python 12_req_check.py
+pandas: 설치된 버전 3.0.5, 원하는 버전 3.0.5 → 같음
+not-a-real-package-xyz: 설치 안 됨 (원하는 버전 1.0)
+
+$ python 12_project_card.py
+이름        월별 지출 요약기
+입력        내가 만든 가짜 지출 CSV (date, category, amount)
+출력        범주별 합계를 화면에 출력
+쓸 도구      csv, collections (표준 라이브러리)
+안전 조건     원본은 읽기만, 인터넷 없이, 실제 개인 정보 없이
+다 되었다는 기준 손으로 계산한 합계와 같음
