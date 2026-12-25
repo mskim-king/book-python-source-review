@@ -18,3 +18,8 @@
   - [02-3. 숫자와 계산](pages/02-3-num.md)
   - [02-4. 문자열 다루기](pages/02-4-str.md)
   - [02-5. 소스 리뷰: 체질량지수 계산기](pages/02-5-review.md)
+- [03. 판단과 반복](pages/03-flow.md)
+  - [03-1. if: 조건에 따라 가르기](pages/03-1-if.md)
+  - [03-2. for: 반복하기](pages/03-2-for.md)
+  - [03-3. while과 break](pages/03-3-while.md)
+  - [03-4. 소스 리뷰: 합계와 구구단](pages/03-4-review.md)

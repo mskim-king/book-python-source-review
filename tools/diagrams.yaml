@@ -627,3 +627,163 @@ diagrams:
       - { icon: "📏", title: 단위 맞추기, desc: "*170 ÷ 100 = 1.7m*", color: amber, ex: "cm → m" }
       - { icon: "🧮", title: 계산, desc: "*65 ÷ (1.7 × 1.7)*", color: emerald, ex: "제곱으로 나누기" }
       - { icon: "🖥️", title: 보여 주기, desc: "*22.5*", color: violet, ex: "소수 첫째 자리" }
+
+  # ───────────── 03장 판단과 반복 ─────────────
+
+  - file: p03-1-comic-if.png
+    kicker: 03-1 · if
+    layout: comic
+    columns: 2
+    title: "*if* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🔀 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '조건에 따라 *다르게* 하려면요?'}
+      caption: 질문
+    - color: cyan
+      scene: ❓ ➡️
+      bubbles:
+      - {who: 🦊, side: right, text: '*if 조건:* 아래에 *들여써*.'}
+      caption: if
+    - color: emerald
+      scene: ↩️ 🅱️
+      bubbles:
+      - {who: 🦊, side: right, text: '아니면 *elif*, 나머지는 *else*.'}
+      caption: 갈래
+    - color: red
+      scene: = ⚖️
+      bubbles:
+      - {who: 🐣, side: left, text: '*비교*는 *==*, *=*는 담기!'}
+      caption: 주의
+
+  - file: p03-1-flow-if.png
+    kicker: 03-1 · 순서
+    layout: flow
+    title: "*if*가 갈래를 고르는 순서"
+    subtitle: score = 72일 때
+    steps:
+      - { icon: "📥", title: 값 확인, desc: "*score = 72*", color: cyan, ex: "조건 검사 시작" }
+      - { icon: "❓", title: "90 이상?", desc: "*아니오*", color: amber, ex: "다음 갈래로" }
+      - { icon: "✅", title: "70 이상?", desc: "*예*", color: emerald, ex: "B 출력" }
+      - { icon: "🏁", title: 끝, desc: "*else는 건너뜀*", color: violet, ex: "다음 줄로" }
+
+  - file: p03-2-comic-for.png
+    kicker: 03-2 · for
+    layout: comic
+    columns: 2
+    title: "*for* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🔁 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '같은 일을 *여러 번* 하려면요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📋 ➡️
+      bubbles:
+      - {who: 🦊, side: right, text: '*for*로 목록을 *하나씩* 꺼내.'}
+      caption: for
+    - color: emerald
+      scene: 0️⃣1️⃣2️⃣
+      bubbles:
+      - {who: 🦊, side: right, text: '*range(3)*은 *0, 1, 2*야.'}
+      caption: range
+    - color: violet
+      scene: ➕ 15
+      bubbles:
+      - {who: 🐣, side: left, text: '*1부터 5까지 합*이 *15*네요!'}
+      caption: 합계
+
+  - file: p03-2-cards-for.png
+    kicker: 03-2 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*for 반복*을 한눈에"
+    subtitle: 실행 결과 기준
+    cards:
+      - { icon: "📋", title: 목록 꺼내기, desc: "*사과 · 배 · 귤*", ex: "for fruit in fruits", color: cyan }
+      - { icon: "🔢", title: range(3), desc: "*0 · 1 · 2*", ex: "3번 반복", color: emerald }
+      - { icon: "🔢", title: range(1, 4), desc: "*1 · 2 · 3*", ex: "끝 숫자는 제외", color: amber }
+      - { icon: "➕", title: 합계, desc: "*15*", ex: "total += n", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p03-3-comic-while.png
+    kicker: 03-3 · while과 break
+    layout: comic
+    columns: 2
+    title: "*while과 break* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: ♾️ 😱
+      bubbles:
+      - {who: 🐣, side: left, text: '*끝나지 않는* 반복이 무서워요.'}
+      caption: 걱정
+    - color: cyan
+      scene: 🛑 ⌨️
+      bubbles:
+      - {who: 🦊, side: right, text: '*Control-C*로 멈출 수 있어.'}
+      caption: 중단
+    - color: emerald
+      scene: ➖ 1
+      bubbles:
+      - {who: 🦊, side: right, text: '조건이 *거짓이 되게* 값을 바꿔.'}
+      caption: 조건
+    - color: violet
+      scene: ⏭️ ⏹️
+      bubbles:
+      - {who: 🐣, side: left, text: '*continue*는 건너뛰기, *break*는 끝내기!'}
+      caption: 정리
+
+  - file: p03-3-flow-while.png
+    kicker: 03-3 · 순서
+    layout: flow
+    title: "*while*이 도는 순서"
+    subtitle: count = 3에서 시작
+    steps:
+      - { icon: "3️⃣", title: count = 3, desc: "*3 > 0*이라 반복", color: cyan, ex: "남은 횟수: 3" }
+      - { icon: "2️⃣", title: count = 2, desc: "*2 > 0*이라 반복", color: emerald, ex: "남은 횟수: 2" }
+      - { icon: "1️⃣", title: count = 1, desc: "*1 > 0*이라 반복", color: amber, ex: "남은 횟수: 1" }
+      - { icon: "🏁", title: count = 0, desc: "*0 > 0*은 거짓", color: violet, ex: "끝" }
+
+  - file: p03-4-comic-review.png
+    kicker: 03-4 · 소스 리뷰
+    layout: comic
+    columns: 2
+    title: "*소스 리뷰* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🔢 2450
+      bubbles:
+      - {who: 🐣, side: left, text: '짝수 합이 *2450*이에요. *오류도 없는데*요!'}
+      caption: 이상
+    - color: red
+      scene: 🔚 100
+      bubbles:
+      - {who: 🦊, side: right, text: '*range(1, 100)*은 *100이 빠져*.'}
+      caption: 원인
+    - color: cyan
+      scene: ✏️ 101
+      bubbles:
+      - {who: 🦊, side: right, text: '*끝 숫자+1*로 고치면 돼.'}
+      caption: 수정
+    - color: emerald
+      scene: ✅ 2550
+      bubbles:
+      - {who: 🐣, side: left, text: '*2550*이 나왔어요!'}
+      caption: 성공
+
+  - file: p03-4-flow-review.png
+    kicker: 03-4 · 순서
+    layout: flow
+    title: "*구구단 합계*가 쌓이는 순서"
+    subtitle: 3단 (가상 연습)
+    steps:
+      - { icon: "1️⃣", title: 3 × 1 = 3, desc: "*total = 3*", color: cyan, ex: "첫 번째" }
+      - { icon: "2️⃣", title: 3 × 2 = 6, desc: "*total = 9*", color: emerald, ex: "두 번째" }
+      - { icon: "3️⃣", title: 3 × 3 = 9, desc: "*total = 18*", color: amber, ex: "세 번째" }
+      - { icon: "9️⃣", title: 3 × 9 = 27, desc: "*total = 135*", color: violet, ex: "아홉 번째 끝" }
