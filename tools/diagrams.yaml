@@ -424,3 +424,206 @@ diagrams:
       - { icon: "📁", title: 파일 위치, desc: "*그 폴더에서*", color: amber, ex: "ls·dir" }
       - { icon: "✍️", title: 철자·따옴표, desc: "*그대로 옮기기*", color: violet, ex: "SyntaxError" }
       - { icon: "📦", title: 패키지, desc: "*설치 여부*", color: red, ex: "ModuleNotFound" }
+
+  # ───────────── 02장 첫 코드 읽기 ─────────────
+
+  - file: p02-1-comic-print.png
+    kicker: 02-1 · 첫 코드 읽기
+    layout: comic
+    columns: 2
+    title: "*첫 코드 읽기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🖥️ ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '화면에 *글자*를 띄우려면요?'}
+      caption: 질문
+    - color: cyan
+      scene: ✍️ ▶️
+      bubbles:
+      - {who: 🦊, side: right, text: '*print*에 *따옴표*로 감싼 글자를 줘.'}
+      caption: print
+    - color: red
+      scene: 🚫 ❝
+      bubbles:
+      - {who: 🦊, side: right, text: '*따옴표를 빼면* 이름으로 읽혀서 *오류*야.'}
+      caption: 오류
+    - color: emerald
+      scene: ✅ 🎉
+      bubbles:
+      - {who: 🐣, side: left, text: '*안녕, 파이썬*이 나왔어요!'}
+      caption: 성공
+
+  - file: p02-1-flow-print.png
+    kicker: 02-1 · 순서
+    layout: flow
+    title: "*print*가 일하는 순서"
+    subtitle: 코드 한 줄 → 실행 → 화면
+    steps:
+      - { icon: "✍️", title: 코드 쓰기, desc: "*print(값)*", color: cyan, ex: "따옴표 주의" }
+      - { icon: "▶️", title: 실행, desc: "*위에서 아래로*", color: amber, ex: "한 줄씩" }
+      - { icon: "🖥️", title: 화면, desc: "*결과가 나옴*", color: emerald, ex: "줄바꿈 자동" }
+
+  - file: p02-2-comic-var.png
+    kicker: 02-2 · 변수
+    layout: comic
+    columns: 2
+    title: "*변수* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🏷️ ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '값을 *여러 번* 쓰려면요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📛 =
+      bubbles:
+      - {who: 🦊, side: right, text: '값에 *이름표*를 붙여. *name = 값*.'}
+      caption: 이름표
+    - color: emerald
+      scene: 🔄 28→29
+      bubbles:
+      - {who: 🦊, side: right, text: '같은 이름에 *다시 담으면* 값이 바뀌어.'}
+      caption: 바꾸기
+    - color: red
+      scene: 1️⃣ ❌
+      bubbles:
+      - {who: 🐣, side: left, text: '*숫자로 시작*하는 이름은 *안 되죠*?'}
+      caption: 규칙
+
+  - file: p02-2-cards-var.png
+    kicker: 02-2 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*변수*는 값에 붙이는 이름표"
+    subtitle: 이름 = 값
+    cards:
+      - { icon: "🏷️", title: 이름표 붙이기, desc: "*name = 민수*", ex: "글자(str)", color: cyan }
+      - { icon: "🔢", title: 숫자 담기, desc: "*age = 28*", ex: "정수(int)", color: emerald }
+      - { icon: "🔄", title: 값 바꾸기, desc: "*age = age + 1*", ex: "오른쪽부터 계산", color: amber }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p02-3-comic-num.png
+    kicker: 02-3 · 숫자와 계산
+    layout: comic
+    columns: 2
+    title: "*숫자와 계산* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🧮 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '*나누기*는 왜 *소수*로 나와요?'}
+      caption: 질문
+    - color: cyan
+      scene: ➗ 5.0
+      bubbles:
+      - {who: 🦊, side: right, text: '*/는 항상 소수*야. *몫은 //*.'}
+      caption: 나누기
+    - color: emerald
+      scene: 📏 🔢
+      bubbles:
+      - {who: 🦊, side: right, text: '*round*로 *자릿수*를 정리해.'}
+      caption: 정리
+    - color: violet
+      scene: ✅ 1833.3
+      bubbles:
+      - {who: 🐣, side: left, text: '평균이 *깔끔*해졌어요!'}
+      caption: 성공
+
+  - file: p02-3-cards-num.png
+    kicker: 02-3 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*연산자*를 한눈에 (a=7, b=2)"
+    subtitle: 실행 결과 기준
+    cards:
+      - { icon: "➕", title: 더하기·빼기·곱하기, desc: "*9 · 5 · 14*", ex: "+ - *", color: cyan }
+      - { icon: "➗", title: 나누기, desc: "*3.5*", ex: "/", color: emerald }
+      - { icon: "🧩", title: 몫과 나머지, desc: "*3 · 1*", ex: "// %", color: amber }
+      - { icon: "⬆️", title: 거듭제곱, desc: "*49*", ex: "**", color: violet }
+      - { icon: "🎯", title: 반올림, desc: "*1833.3*", ex: "round(값, 1)", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p02-4-comic-str.png
+    kicker: 02-4 · 문자열 다루기
+    layout: comic
+    columns: 2
+    title: "*문자열 다루기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: ✂️ ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '글자 *앞부분만* 쓰고 싶어요.'}
+      caption: 질문
+    - color: cyan
+      scene: 0️⃣1️⃣2️⃣
+      bubbles:
+      - {who: 🦊, side: right, text: '*번호는 0부터*야. *[0:3]*이면 3글자.'}
+      caption: 자르기
+    - color: emerald
+      scene: 🧵 f
+      bubbles:
+      - {who: 🦊, side: right, text: '변수는 *f-문자열*로 글 속에 넣어.'}
+      caption: 끼우기
+    - color: red
+      scene: ➕ 🔢 ❌
+      bubbles:
+      - {who: 🐣, side: left, text: '글자에 *숫자를 더하면* 오류군요.'}
+      caption: 오류
+
+  - file: p02-4-cards-str.png
+    kicker: 02-4 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*문자열*로 할 수 있는 일"
+    subtitle: 실행 결과 기준
+    cards:
+      - { icon: "📏", title: 세기, desc: "*len → 3*", ex: "len(word)", color: cyan }
+      - { icon: "🧵", title: 잇기·반복, desc: "*파이썬 공부*", ex: "+ *", color: emerald }
+      - { icon: "✂️", title: 자르기, desc: "*[0:3] → 파이썬*", ex: "번호는 0부터", color: amber }
+      - { icon: "🧹", title: 다듬기, desc: "*strip, split, upper*", ex: "공백·쪼개기·대문자", color: violet }
+      - { icon: "🧩", title: 끼워 넣기, desc: "*f-문자열*", ex: "{{값}}", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p02-5-comic-review.png
+    kicker: 02-5 · 소스 리뷰
+    layout: comic
+    columns: 2
+    title: "*소스 리뷰* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📄 🔍
+      bubbles:
+      - {who: 🐣, side: left, text: '오류는 없는데 *0.0*이 나와요!'}
+      caption: 이상
+    - color: red
+      scene: 📏 cm/m
+      bubbles:
+      - {who: 🦊, side: right, text: '*cm를 m로* 안 바꿔서 그래.'}
+      caption: 원인
+    - color: cyan
+      scene: ✏️ ÷100
+      bubbles:
+      - {who: 🦊, side: right, text: '*한 줄*만 고치면 돼.'}
+      caption: 수정
+    - color: emerald
+      scene: ✅ 22.5
+      bubbles:
+      - {who: 🐣, side: left, text: '*결과가 말이 되는지*도 봐야겠네요.'}
+      caption: 습관
+
+  - file: p02-5-flow-review.png
+    kicker: 02-5 · 순서
+    layout: flow
+    title: "*BMI 계산*이 흐르는 순서"
+    subtitle: 가상 값 (170cm, 65kg)
+    steps:
+      - { icon: "📥", title: 값 담기, desc: "*170cm · 65kg*", color: cyan, ex: "이름표 두 개" }
+      - { icon: "📏", title: 단위 맞추기, desc: "*170 ÷ 100 = 1.7m*", color: amber, ex: "cm → m" }
+      - { icon: "🧮", title: 계산, desc: "*65 ÷ (1.7 × 1.7)*", color: emerald, ex: "제곱으로 나누기" }
+      - { icon: "🖥️", title: 보여 주기, desc: "*22.5*", color: violet, ex: "소수 첫째 자리" }

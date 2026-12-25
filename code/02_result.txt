@@ -1,0 +1,65 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+
+$ python code/02_print.py
+안녕, 파이썬
+1 + 2 = 3
+줄 하나 줄 둘
+A-B
+끝!
+다음 줄
+
+$ python code/02_var.py
+민수 29
+<class 'str'> <class 'int'>
+
+$ python code/02_num.py
+9 5 14
+3.5
+3
+1
+49
+5.0
+0.30000000000000004
+1833.3
+
+$ python code/02_str.py
+3
+파이썬 공부
+파이썬파이썬파이썬
+파이썬
+공백
+['a', 'b', 'c']
+민수님은 29살입니다
+HELLO
+
+$ python code/02_review_bmi.py
+키 170cm, 몸무게 65kg
+BMI: 22.5
+
+$ python code/02_review_bmi_bug.py
+BMI: 0.0
+
+$ bash code/02_errors_demo.sh
+--- ① 따옴표 없이 글자를 씀
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    print(안녕)
+          ^^^^
+NameError: name '안녕' is not defined
+--- ② 이름이 숫자로 시작함
+  File "<string>", line 1
+    1st = 1
+    ^
+SyntaxError: invalid decimal literal
+--- ③ 대소문자가 다름
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    print(Age)
+          ^^^
+NameError: name 'Age' is not defined. Did you mean: 'age'?
+--- ④ 글자와 숫자를 더함
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    print("나이: " + 29)
+          ~~~~~~~~~^~~~
+TypeError: can only concatenate str (not "int") to str
