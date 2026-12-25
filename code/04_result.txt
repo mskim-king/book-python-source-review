@@ -1,0 +1,66 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+
+$ python code/04_list.py
+['사과', '배', '귤']
+사과 귤
+3
+['사과', '배', '귤', '포도']
+['사과', '복숭아', '귤', '포도']
+['사과', '복숭아', '포도']
+True
+['복숭아', '포도']
+[10, 20, 30] 30 10 60
+[10, 20, 30]
+
+$ python code/04_dict.py
+민수
+{'이름': '민수', '나이': 30, '부서': '기획'}
+없음
+이름 → 민수
+나이 → 30
+부서 → 기획
+True
+2
+
+$ python code/04_tuple_set.py
+3 4
+['a', 'b', 'c'] 3
+[2, 3] [1, 2, 3, 4] [1]
+True
+
+$ python code/04_nest.py
+노트
+1 2 3500
+2 1 12000
+{"id": 1, "items": ["펜", "노트"], "price": 3500}
+<class 'str'>
+3501
+
+$ python code/04_review.py
+펜: 1200 x 3 = 3600
+노트: 3500 x 2 = 7000
+가방: 12000 x 1 = 12000
+합계: 22600
+
+$ python code/04_review_bug.py
+합계: 12000
+
+$ bash code/04_errors_demo.sh
+--- ① 없는 번호로 꺼냄
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    print(fruits[5])
+          ~~~~~~^^^
+IndexError: list index out of range
+--- ② 없는 이름표로 꺼냄
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    print(person["전화"])
+          ~~~~~~^^^^^^^^
+KeyError: '전화'
+--- ③ 튜플의 값을 바꾸려 함
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    point[0] = 1
+    ~~~~~^^^
+TypeError: 'tuple' object does not support item assignment

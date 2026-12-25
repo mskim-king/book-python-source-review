@@ -787,3 +787,206 @@ diagrams:
       - { icon: "2️⃣", title: 3 × 2 = 6, desc: "*total = 9*", color: emerald, ex: "두 번째" }
       - { icon: "3️⃣", title: 3 × 3 = 9, desc: "*total = 18*", color: amber, ex: "세 번째" }
       - { icon: "9️⃣", title: 3 × 9 = 27, desc: "*total = 135*", color: violet, ex: "아홉 번째 끝" }
+
+  # ───────────── 04장 묶어 담기 ─────────────
+
+  - file: p04-1-comic-list.png
+    kicker: 04-1 · 리스트
+    layout: comic
+    columns: 2
+    title: "*리스트* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📦 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '값 *여러 개*를 한 번에 담으려면요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📋 0️⃣
+      bubbles:
+      - {who: 🦊, side: right, text: '*리스트*에 담고 *번호(0부터)*로 꺼내.'}
+      caption: 리스트
+    - color: emerald
+      scene: ➕ ➖
+      bubbles:
+      - {who: 🦊, side: right, text: '*append*로 더하고 *remove*로 지워.'}
+      caption: 수정
+    - color: red
+      scene: 5️⃣ ❌
+      bubbles:
+      - {who: 🐣, side: left, text: '*없는 번호*는 *IndexError*네요.'}
+      caption: 오류
+
+  - file: p04-1-cards-list.png
+    kicker: 04-1 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*리스트*의 번호"
+    subtitle: fruits = [사과, 배, 귤]
+    cards:
+      - { icon: "0️⃣", title: "0번", desc: "*사과*", ex: "fruits[0]", color: cyan }
+      - { icon: "1️⃣", title: "1번", desc: "*배*", ex: "fruits[1]", color: emerald }
+      - { icon: "2️⃣", title: "2번", desc: "*귤*", ex: "fruits[2]", color: amber }
+      - { icon: "🔚", title: "-1번", desc: "*귤(마지막)*", ex: "fruits[-1]", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p04-2-comic-dict.png
+    kicker: 04-2 · 딕셔너리
+    layout: comic
+    columns: 2
+    title: "*딕셔너리* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🏷️ ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '이름이 *있는 값*은 어떻게 담아요?'}
+      caption: 질문
+    - color: cyan
+      scene: 🗂️ 🔑
+      bubbles:
+      - {who: 🦊, side: right, text: '*딕셔너리*에 *이름표: 값*으로 담아.'}
+      caption: dict
+    - color: emerald
+      scene: 🔍 get
+      bubbles:
+      - {who: 🦊, side: right, text: '없을 수도 있으면 *get*으로 꺼내.'}
+      caption: get
+    - color: red
+      scene: 🔑 ❌
+      bubbles:
+      - {who: 🐣, side: left, text: '*없는 이름표*는 *KeyError*군요.'}
+      caption: 오류
+
+  - file: p04-2-cards-dict.png
+    kicker: 04-2 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*딕셔너리*는 이름표 상자"
+    subtitle: person = 이름, 나이, 부서
+    cards:
+      - { icon: "🏷️", title: "이름", desc: "*민수*", ex: "person 이름표", color: cyan }
+      - { icon: "🔢", title: "나이", desc: "*29 → 30*", ex: "값 바꾸기", color: emerald }
+      - { icon: "➕", title: "부서", desc: "*기획*", ex: "없는 이름표는 추가", color: amber }
+      - { icon: "🗑️", title: "del", desc: "*부서 지움*", ex: "2쌍이 남음", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p04-3-comic-tuple-set.png
+    kicker: 04-3 · 튜플과 집합
+    layout: comic
+    columns: 2
+    title: "*튜플과 집합* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🔒 📦
+      bubbles:
+      - {who: 🐣, side: left, text: '*바꿀 수 없는* 묶음도 있어요?'}
+      caption: 질문
+    - color: cyan
+      scene: (3, 4)
+      bubbles:
+      - {who: 🦊, side: right, text: '*튜플*이야. 바꾸면 *TypeError*.'}
+      caption: 튜플
+    - color: emerald
+      scene: ⭕ ➕
+      bubbles:
+      - {who: 🦊, side: right, text: '*집합*은 *중복 없이* 겹치고 합쳐.'}
+      caption: 집합
+    - color: violet
+      scene: 🧹 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*중복 정리*에 딱 좋겠어요!'}
+      caption: 활용
+
+  - file: p04-3-cards-tuple-set.png
+    kicker: 04-3 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*집합 연산*을 한눈에"
+    subtitle: A = 1,2,3 · B = 2,3,4
+    cards:
+      - { icon: "🧹", title: "중복 제거", desc: "*a, b, c → 3개*", ex: "set(tags)", color: cyan }
+      - { icon: "🤝", title: "겹침", desc: "*[2, 3]*", ex: "A & B", color: emerald }
+      - { icon: "🧲", title: "합침", desc: "*[1, 2, 3, 4]*", ex: "세로선 기호", color: amber }
+      - { icon: "➖", title: "차이", desc: "*[1]*", ex: "A - B", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p04-4-comic-nest.png
+    kicker: 04-4 · 중첩 자료 읽기
+    layout: comic
+    columns: 2
+    title: "*중첩 자료 읽기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🪆 😵
+      bubbles:
+      - {who: 🐣, side: left, text: '리스트 안에 *딕셔너리*가 또 있어요.'}
+      caption: 복잡
+    - color: cyan
+      scene: 🧅 1️⃣
+      bubbles:
+      - {who: 🦊, side: right, text: '*바깥부터 한 겹씩* 꺼내 봐.'}
+      caption: 한 겹씩
+    - color: emerald
+      scene: 🧾 ↔️
+      bubbles:
+      - {who: 🦊, side: right, text: '*JSON*은 이런 자료를 *글자로 적은 것*이야.'}
+      caption: JSON
+    - color: violet
+      scene: 🖨️ ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*print*로 한 겹씩 찍어 볼게요!'}
+      caption: 습관
+
+  - file: p04-4-flow-nest.png
+    kicker: 04-4 · 순서
+    layout: flow
+    title: "*겹친 자료*를 한 겹씩 읽기"
+    subtitle: orders[0][items][1]
+    steps:
+      - { icon: "📚", title: "orders", desc: "*주문 목록*(리스트)", color: cyan, ex: "전체" }
+      - { icon: "📄", title: "orders[0]", desc: "*첫 번째 주문*(딕셔너리)", color: emerald, ex: "0번" }
+      - { icon: "🏷️", title: "items 이름표", desc: "*펜, 노트*(리스트)", color: amber, ex: "이름표로 꺼내기" }
+      - { icon: "📒", title: "items의 1번", desc: "*노트*", color: violet, ex: "결과" }
+
+  - file: p04-5-comic-review.png
+    kicker: 04-5 · 소스 리뷰
+    layout: comic
+    columns: 2
+    title: "*소스 리뷰* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🛒 12000
+      bubbles:
+      - {who: 🐣, side: left, text: '합계가 *12000*이에요. *마지막 것만*이요!'}
+      caption: 이상
+    - color: red
+      scene: ➕ vs =
+      bubbles:
+      - {who: 🦊, side: right, text: '*+=* 대신 *=*를 써서 *덮어썼어*.'}
+      caption: 원인
+    - color: cyan
+      scene: ✏️ +=
+      bubbles:
+      - {who: 🦊, side: right, text: '*한 글자*만 고치면 돼.'}
+      caption: 수정
+    - color: emerald
+      scene: ✅ 22600
+      bubbles:
+      - {who: 🐣, side: left, text: '*22600*이 나왔어요!'}
+      caption: 성공
+
+  - file: p04-5-flow-review.png
+    kicker: 04-5 · 순서
+    layout: flow
+    title: "*장바구니 합계*가 쌓이는 순서"
+    subtitle: 가상 데이터
+    steps:
+      - { icon: "🖊️", title: "펜", desc: "*1200 × 3 = 3600*", color: cyan, ex: "total = 3600" }
+      - { icon: "📓", title: "노트", desc: "*3500 × 2 = 7000*", color: emerald, ex: "total = 10600" }
+      - { icon: "🎒", title: "가방", desc: "*12000 × 1 = 12000*", color: amber, ex: "total = 22600" }
+      - { icon: "🏁", title: "합계", desc: "*22600*", color: violet, ex: "출력" }
