@@ -1,0 +1,92 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+# 실행 위치: code 폴더 (cd code)
+
+$ python skill_demo/scripts/summarize.py --input data/monthly_sales.csv --column amount --top 3
+읽는 중: data/monthly_sales.csv
+행 24개, 합계 404,400, 평균 16,850
+최댓값 35,000, 상위 3개 [35000, 31500, 28000]
+
+$ python skill_demo/scripts/summarize.py --input data/monthly_sales.csv --column amount --json
+읽는 중: data/monthly_sales.csv
+{"rows": 24, "sum": 404400, "mean": 16850, "max": 35000, "top": [35000, 31500, 28000]}
+
+$ bash 10_cli_demo.sh
+--- ① 기본
+안녕하세요, 민수님
+--- ② 옵션
+안녕하세요, 민수님!
+안녕하세요, 민수님!
+--- ③ 도움말
+usage: 10_cli.py [-h] [--times TIMES] [--shout] name
+
+인사 만들기 (연습)
+
+positional arguments:
+  name           인사할 이름
+
+options:
+  -h, --help     show this help message and exit
+  --times TIMES  반복 횟수
+  --shout        느낌표를 붙임
+--- ④ 필수 인자 빠짐
+usage: 10_cli.py [-h] [--times TIMES] [--shout] name
+10_cli.py: error: the following arguments are required: name
+종료 코드: 2
+--- ⑤ 숫자가 아닌 값
+usage: 10_cli.py [-h] [--times TIMES] [--shout] name
+10_cli.py: error: argument --times: invalid int value: 'abc'
+종료 코드: 2
+
+$ bash 10_io_demo.sh
+--- ① 정상: 결과(표준 출력)만 보기
+{"count": 3, "sum": 6}
+종료 코드: 0
+--- ② 정상: 로그(표준 오류)까지 함께 보기
+계산 중...
+{"count": 3, "sum": 6}
+--- ③ 깨진 입력
+입력 오류: JSONDecodeError
+종료 코드: 1
+--- ④ 결과를 다른 프로그램이 이어서 읽기
+9
+
+$ python 10_api.py
+상태: 401 → 인증 실패. 키를 확인하세요
+키가 설정되어 있나: False
+
+$ FAKE_API_KEY=dummy-not-a-real-key python 10_api.py
+상태: 200 항목: [1, 2, 3]
+키가 설정되어 있나: True
+
+$ bash 10_review_demo.sh
+--- ① 고친 스킬 스크립트: 로그는 표준 오류, 결과는 표준 출력
+404400
+--- ② 로그가 결과에 섞인 스크립트
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; print(json.load(sys.stdin)["sum"])
+                           ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/local/lib/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+$ bash 10_errors_demo.sh
+--- ① 없는 파일 이름을 줌
+읽는 중: data/없는파일.csv
+오류: 파일이 없습니다: data/없는파일.csv
+종료 코드: 1
+--- ② 칸 이름이 틀림
+읽는 중: data/monthly_sales.csv
+오류: 칸 이름이 없습니다: 금액
+종료 코드: 1

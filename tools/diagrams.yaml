@@ -1997,3 +1997,204 @@ diagrams:
       - { icon: "➖", title: "차이", desc: "*57,800 − 47,200*", color: amber, ex: "10,600" }
       - { icon: "➗", title: "지난달로 나눔", desc: "*÷ 47,200*", color: emerald, ex: "0.2246" }
       - { icon: "💯", title: "퍼센트", desc: "*× 100 → +22.5%*", color: violet, ex: "소수 첫째 자리" }
+
+  # ───────────── 10장 AI 스킬·에이전트용 스크립트 ─────────────
+
+  - file: p10-1-comic-anatomy.png
+    kicker: 10-1 · 스킬·에이전트용 스크립트는 어떻게 생겼나
+    layout: comic
+    columns: 2
+    title: "*스킬·에이전트용 스크립트는 어떻게 생겼나* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📁 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '*스킬 폴더*에는 *뭐*가 들어 있어요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📄 SKILL.md
+      bubbles:
+      - {who: 🦊, side: right, text: '*SKILL.md*는 *필수*고 *스크립트*도 둘 수 있어.'}
+      caption: 구조
+    - color: red
+      scene: 🔍 ⚠️
+      bubbles:
+      - {who: 🦊, side: right, text: '남이 준 건 *스크립트까지* *읽어 봐*.'}
+      caption: 주의
+    - color: emerald
+      scene: ▶️ ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*직접 실행*해서 *확인*해 볼게요!'}
+      caption: 습관
+
+  - file: p10-1-cards-anatomy.png
+    kicker: 10-1 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*스킬 폴더*의 구성"
+    subtitle: 가상 연습 예시
+    cards:
+      - { icon: "📄", title: "SKILL.md", desc: "*필수*", ex: "이름·설명·지침", color: cyan }
+      - { icon: "🐍", title: "scripts/", desc: "*선택*", ex: "파이썬 스크립트", color: emerald }
+      - { icon: "🔐", title: "검토", desc: "*스크립트까지*", ex: "신뢰할 수 있는 출처만", color: red }
+      - { icon: "▶️", title: "직접 실행", desc: "*결과 확인*", ex: "믿기 전에 확인", color: amber }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p10-2-comic-cli.png
+    kicker: 10-2 · 명령줄 인자
+    layout: comic
+    columns: 2
+    title: "*명령줄 인자* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📞 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '스킬은 스크립트에 *값*을 어떻게 넘겨요?'}
+      caption: 질문
+    - color: cyan
+      scene: ⌨️ --opt
+      bubbles:
+      - {who: 🦊, side: right, text: '*명령줄 인자*로 넘겨. *argparse*가 받아.'}
+      caption: argparse
+    - color: emerald
+      scene: 📖 --help
+      bubbles:
+      - {who: 🦊, side: right, text: '*--help*는 *자동*으로 만들어져.'}
+      caption: 도움말
+    - color: red
+      scene: 🔢 2
+      bubbles:
+      - {who: 🐣, side: left, text: '잘못 부르면 *종료 코드 2*네요.'}
+      caption: 종료
+
+  - file: p10-2-flow-cli.png
+    kicker: 10-2 · 순서
+    layout: flow
+    title: "*인자*가 읽히는 순서"
+    subtitle: python 10_cli.py 민수 --times 2
+    steps:
+      - { icon: "⌨️", title: "부르기", desc: "*민수 --times 2*", color: cyan, ex: "명령줄에 적음" }
+      - { icon: "🧩", title: "parse_args", desc: "*인자 해석*", color: amber, ex: "형 검사(int)" }
+      - { icon: "📦", title: "args에 담김", desc: "*args.name, args.times*", color: emerald, ex: "점으로 꺼냄" }
+      - { icon: "🏁", title: "종료", desc: "*정상 0 / 오류 2*", color: violet, ex: "종료 코드" }
+
+  - file: p10-3-comic-io.png
+    kicker: 10-3 · 입력과 출력
+    layout: comic
+    columns: 2
+    title: "*입력과 출력* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📥📤 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '결과랑 *로그*를 *같이 print*해도 돼요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📤 stdout
+      bubbles:
+      - {who: 🦊, side: right, text: '*결과*는 *표준 출력*, *로그*는 *표준 오류*.'}
+      caption: 분리
+    - color: emerald
+      scene: 🧾 json
+      bubbles:
+      - {who: 🦊, side: right, text: '결과를 *JSON*으로 내면 *이어 읽기* 쉬워.'}
+      caption: JSON
+    - color: violet
+      scene: 🔢 0/1
+      bubbles:
+      - {who: 🐣, side: left, text: '*실패하면 0이 아닌 종료 코드*로요.'}
+      caption: 종료
+
+  - file: p10-3-cards-io.png
+    kicker: 10-3 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*세 갈래 길*"
+    subtitle: 표준 입력 · 출력 · 오류
+    cards:
+      - { icon: "📥", title: "표준 입력", desc: "*sys.stdin*", ex: "JSON 읽기", color: cyan }
+      - { icon: "📤", title: "표준 출력", desc: "*print(결과)*", ex: "JSON 한 덩어리", color: emerald }
+      - { icon: "📣", title: "표준 오류", desc: "*file=sys.stderr*", ex: "로그·오류 안내", color: amber }
+      - { icon: "🔢", title: "종료 코드", desc: "*0 정상 / 1 실패*", ex: "sys.exit(1)", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p10-4-comic-api.png
+    kicker: 10-4 · 외부 서비스 호출 읽기
+    layout: comic
+    columns: 2
+    title: "*외부 서비스 호출 읽기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🌐 🔑
+      bubbles:
+      - {who: 🐣, side: left, text: '*API 키*는 *코드에 써도* 되죠?'}
+      caption: 질문
+    - color: red
+      scene: 🚫 코드
+      bubbles:
+      - {who: 🦊, side: right, text: '*안 돼!* *환경 변수*로 받고 *출력하지 마*.'}
+      caption: 금지
+    - color: cyan
+      scene: 📨 → 📩
+      bubbles:
+      - {who: 🦊, side: right, text: '*요청* 보내고 *응답 코드*부터 봐. *200*이면 성공.'}
+      caption: 읽기
+    - color: emerald
+      scene: 🔑 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*키 값*은 *절대 안 찍을게요*!'}
+      caption: 습관
+
+  - file: p10-4-flow-api.png
+    kicker: 10-4 · 순서
+    layout: flow
+    title: "*API 호출 코드*를 읽는 순서"
+    subtitle: 10_api.py
+    steps:
+      - { icon: "🔑", title: "키 읽기", desc: "*os.environ.get*", color: red, ex: "코드에 쓰지 않음" }
+      - { icon: "📨", title: "요청 만들기", desc: "*주소 + 헤더*", color: cyan, ex: "Authorization" }
+      - { icon: "📩", title: "응답 읽기", desc: "*상태 코드 + JSON*", color: emerald, ex: "200 성공, 401 인증 실패" }
+      - { icon: "🛟", title: "오류 처리", desc: "*HTTPError, timeout*", color: amber, ex: "무한정 기다리지 않기" }
+
+  - file: p10-5-comic-review.png
+    kicker: 10-5 · 소스 리뷰
+    layout: comic
+    columns: 2
+    title: "*소스 리뷰* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🧾❌
+      bubbles:
+      - {who: 🐣, side: left, text: '결과를 *JSON*으로 읽으려는데 *오류*가 나요.'}
+      caption: 이상
+    - color: red
+      scene: 📣 ⚠️
+      bubbles:
+      - {who: 🦊, side: right, text: '*로그*가 *표준 출력*에 섞였어.'}
+      caption: 원인
+    - color: cyan
+      scene: 🔀 stderr
+      bubbles:
+      - {who: 🦊, side: right, text: '*로그*는 *표준 오류*로 보내.'}
+      caption: 수정
+    - color: emerald
+      scene: ✅ 404400
+      bubbles:
+      - {who: 🐣, side: left, text: '*404400*을 *꺼냈어요*!'}
+      caption: 성공
+
+  - file: p10-5-flow-review.png
+    kicker: 10-5 · 순서
+    layout: flow
+    title: "*스킬용 스크립트*의 흐름"
+    subtitle: summarize.py
+    steps:
+      - { icon: "⌨️", title: "인자 받기", desc: "*--input --column*", color: cyan, ex: "argparse" }
+      - { icon: "📖", title: "읽기만", desc: "*CSV 한 칸*", color: emerald, ex: "원본 유지" }
+      - { icon: "🧮", title: "계산", desc: "*합계·평균·상위*", color: amber, ex: "딕셔너리로 모음" }
+      - { icon: "📤", title: "내보내기", desc: "*결과 stdout, 로그 stderr*", color: violet, ex: "실패는 종료 코드 1" }
