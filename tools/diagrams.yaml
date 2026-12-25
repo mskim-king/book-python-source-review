@@ -99,3 +99,328 @@ diagrams:
       - { icon: "1️⃣", title: 첫 번째, desc: "*1200*을\n더함", color: emerald, ex: "total = 1200" }
       - { icon: "2️⃣", title: 두 번째, desc: "*3500*을\n더함", color: amber, ex: "total = 4700" }
       - { icon: "3️⃣", title: 세 번째, desc: "*800*을\n더함", color: violet, ex: "total = 5500" }
+
+  # ───────────── 01장 개발 환경 ─────────────
+
+  - file: p01-1-comic-map.png
+    kicker: 01-1 · 파이썬을 쓰는 방법 한눈에
+    layout: comic
+    columns: 2
+    title: "*파이썬을 쓰는 방법 한눈에* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🤔 🛣️
+      bubbles:
+      - {who: 🐣, side: left, text: '파이썬은 *어디서* 돌려요?'}
+      caption: 질문
+    - color: cyan
+      scene: 🗺️ 4️⃣
+      bubbles:
+      - {who: 🦊, side: right, text: '*네 가지 길*이 있어.'}
+      caption: 지도
+    - color: emerald
+      scene: 💻 ☁️
+      bubbles:
+      - {who: 🦊, side: right, text: '*내 컴퓨터*, *노트북*, *클라우드*…'}
+      caption: 종류
+    - color: violet
+      scene: 🤖 ➕
+      bubbles:
+      - {who: 🐣, side: left, text: '*AI 도구*는 그 위에 얹는 거네요!'}
+      caption: 정리
+
+  - file: p01-1-cards-map.png
+    kicker: 01-1 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*파이썬을 쓰는 방법 한눈에* 한눈에"
+    subtitle: 저자 정리입니다
+    cards:
+      - { icon: "💻", title: 내 컴퓨터, desc: "*설치해서*
+터미널·편집기", ex: "기본 길", color: cyan }
+      - { icon: "📓", title: 노트북형, desc: "*칸 단위*로
+실행", ex: "Jupyter·Colab", color: emerald }
+      - { icon: "☁️", title: 클라우드, desc: "*브라우저*로
+연결", ex: "Codespaces", color: amber }
+      - { icon: "🤖", title: AI 도구, desc: "*위에 얹어*
+코드 도움", ex: "11장", color: violet }
+    note: "*공식 문서*로 확인한 것은 ✅로 표시합니다"
+
+  - file: p01-2-comic-compare.png
+    kicker: 01-2 · 환경별 비교표
+    layout: comic
+    columns: 2
+    title: "*환경별 비교표* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 💻 ☁️ ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '*뭐가 제일 좋아요*?'}
+      caption: 질문
+    - color: cyan
+      scene: 📊 5️⃣
+      bubbles:
+      - {who: 🦊, side: right, text: '*설치·저장·보안*을 비교해 봐.'}
+      caption: 기준
+    - color: red
+      scene: ⚠️ 🗑️
+      bubbles:
+      - {who: 🦊, side: right, text: '웹 노트북은 *임시*일 수 있어.'}
+      caption: 주의
+    - color: emerald
+      scene: ✅ 🧭
+      bubbles:
+      - {who: 🐣, side: left, text: '내 *상황*부터 보면 되겠네요.'}
+      caption: 선택
+
+  - file: p01-2-compare-env.png
+    kicker: 01-2 · 환경 비교
+    layout: cards
+    columns: 2
+    title: "*내 컴퓨터*와 *웹 노트북*, 각자의 장단점"
+    subtitle: 공식 문서와 저자 정리
+    cards:
+      - { icon: "💻", title: 내 컴퓨터에 설치, desc: "*파일이 내 컴퓨터*에 남음\n*설치 권한*이 필요할 수 있음", ex: "설치 뒤 자유롭게", color: cyan }
+      - { icon: "🌐", title: 웹 노트북(Colab 등), desc: "*설치 없이* 시작함\n실행 환경은 *임시*임", ex: "회사 자료 주의", color: emerald }
+    note: "*회사 자료*는 규정 확인 전에는 올리지 않습니다"
+
+  - file: p01-3-comic-plan.png
+    kicker: 01-3 · 이 책의 실습 환경과 장별 사용 환경
+    layout: comic
+    columns: 2
+    title: "*이 책의 실습 환경과 장별 사용 환경* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📚 🧪
+      bubbles:
+      - {who: 🐣, side: left, text: '책의 *결과*는 어디서 나온 거예요?'}
+      caption: 질문
+    - color: cyan
+      scene: 🐧 3️⃣
+      bubbles:
+      - {who: 🦊, side: right, text: '*Python 3.13.18·Linux*에서 돌렸어.'}
+      caption: 환경
+    - color: red
+      scene: 🍎 🪟 ❓
+      bubbles:
+      - {who: 🦊, side: right, text: '*Windows·macOS*는 못 돌렸어.'}
+      caption: 한계
+    - color: emerald
+      scene: 💻 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '그럼 *내 환경*도 꼭 확인할게요.'}
+      caption: 확인
+
+  - file: p01-3-flow-plan.png
+    kicker: 01-3 · 순서
+    layout: flow
+    title: "*이 책의 실습 환경과 장별 사용 환경* 순서"
+    subtitle: 저자 정리입니다
+    steps:
+      - { icon: "📗", title: 입문 02~05장, desc: "*내 컴퓨터*
+설치 막히면 웹 노트북", color: cyan, ex: "터미널 실행" }
+      - { icon: "📁", title: 확장 06~09장, desc: "*파일·폴더*
+내 컴퓨터", color: emerald, ex: "임시 환경 주의" }
+      - { icon: "🤖", title: 활용 10~12장, desc: "*AI 도구*
+깃허브", color: violet, ex: "내 컴퓨터 + 도구" }
+
+  - file: p01-4-comic-install.png
+    kicker: 01-4 · 내 컴퓨터에 설치하기
+    layout: comic
+    columns: 2
+    title: "*내 컴퓨터에 설치하기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📥 🪟🍎
+      bubbles:
+      - {who: 🐣, side: left, text: '어디서 *받아요*?'}
+      caption: 질문
+    - color: cyan
+      scene: 🌐 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: '*공식 페이지*나 공식 문서가 안내한 곳에서.'}
+      caption: 출처
+    - color: red
+      scene: 🍎 🔒
+      bubbles:
+      - {who: 🦊, side: right, text: '*맥*은 *관리자 계정*이 필요하대.'}
+      caption: 주의
+    - color: emerald
+      scene: 🔢 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*버전*이 나오면 *성공*이죠!'}
+      caption: 확인
+
+  - file: p01-4-flow-install.png
+    kicker: 01-4 · 순서
+    layout: flow
+    title: "*내 컴퓨터에 설치하기* 순서"
+    subtitle: 저자 정리입니다
+    steps:
+      - { icon: "📥", title: 받기, desc: "*공식 페이지*에서", color: cyan, ex: "python.org" }
+      - { icon: "⚙️", title: 설치, desc: "*화면 안내*를
+읽으며", color: amber, ex: "관리자 권한 확인" }
+      - { icon: "🪟", title: 새 터미널, desc: "*다시 열고*", color: emerald, ex: "버전 확인" }
+      - { icon: "✅", title: 확인, desc: "*01_env_check.py*", color: violet, ex: "결과 적기" }
+
+  - file: p01-5-comic-run.png
+    kicker: 01-5 · 편집기와 실행 방법 고르기
+    layout: comic
+    columns: 2
+    title: "*편집기와 실행 방법 고르기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📝 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '코드는 *어디에 쓰고* 어떻게 돌려요?'}
+      caption: 질문
+    - color: cyan
+      scene: ⌨️ ▶️
+      bubbles:
+      - {who: 🦊, side: right, text: '*터미널*에서 python 파일 이름!'}
+      caption: 기본
+    - color: emerald
+      scene: 🧩 🔘
+      bubbles:
+      - {who: 🦊, side: right, text: '*편집기 버튼*으로도 돼. *확장*은 따로야.'}
+      caption: 편집기
+    - color: violet
+      scene: 📓 ➕
+      bubbles:
+      - {who: 🐣, side: left, text: '*노트북*은 *셀*로 돌리는군요.'}
+      caption: 노트북
+
+  - file: p01-5-cards-run.png
+    kicker: 01-5 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*편집기와 실행 방법 고르기* 한눈에"
+    subtitle: 저자 정리입니다
+    cards:
+      - { icon: "⌨️", title: 터미널, desc: "*python 파일.py*", ex: "이 책의 기본", color: cyan }
+      - { icon: "🧩", title: 편집기, desc: "*Run Python File*", ex: "확장 설치 필요", color: emerald }
+      - { icon: "📓", title: 노트북, desc: "*셀*로 실행", ex: "jupyter lab", color: violet }
+    note: "*공식 문서*로 확인한 것은 ✅로 표시합니다"
+
+  - file: p01-6-comic-venv.png
+    kicker: 01-6 · 가상환경과 패키지 맛보기
+    layout: comic
+    columns: 2
+    title: "*가상환경과 패키지 맛보기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📦 😵
+      bubbles:
+      - {who: 🐣, side: left, text: '프로젝트마다 *패키지가 달라서* 꼬여요.'}
+      caption: 고민
+    - color: cyan
+      scene: 🗂️ 🧱
+      bubbles:
+      - {who: 🦊, side: right, text: '프로젝트마다 *가상환경*을 따로 만들어.'}
+      caption: 분리
+    - color: emerald
+      scene: ▶️ 🔛
+      bubbles:
+      - {who: 🦊, side: right, text: '*켜고* 쓰고 *끄면* 돼.'}
+      caption: 사용
+    - color: violet
+      scene: 🔍 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*True*가 나오면 *안에서* 도는 거네요!'}
+      caption: 확인
+
+  - file: p01-6-flow-venv.png
+    kicker: 01-6 · 순서
+    layout: flow
+    title: "*가상환경과 패키지 맛보기* 순서"
+    subtitle: 저자 정리입니다
+    steps:
+      - { icon: "🧱", title: 만들기, desc: "*python -m venv*", color: cyan, ex: ".venv 폴더" }
+      - { icon: "🔛", title: 켜기, desc: "*activate*", color: emerald, ex: "운영체제별 명령" }
+      - { icon: "📦", title: 설치, desc: "*python -m pip*", color: amber, ex: "requirements.txt" }
+      - { icon: "🔚", title: 끄기, desc: "*deactivate*", color: violet, ex: "끝" }
+
+  - file: p01-7-comic-work.png
+    kicker: 01-7 · 회사 PC와 보안
+    layout: comic
+    columns: 2
+    title: "*회사 PC와 보안* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🏢 🔒
+      bubbles:
+      - {who: 🐣, side: left, text: '회사 PC엔 *설치가 안 돼요*.'}
+      caption: 문제
+    - color: cyan
+      scene: 📞 🛠️
+      bubbles:
+      - {who: 🦊, side: right, text: '*IT 부서*에 먼저 문의해. 우회는 안 돼.'}
+      caption: 문의
+    - color: red
+      scene: ☁️ 🚫
+      bubbles:
+      - {who: 🦊, side: right, text: '*회사 자료*는 허락 없이 *올리지 마*.'}
+      caption: 주의
+    - color: emerald
+      scene: 🧪 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*가상 데이터*로 연습할게요.'}
+      caption: 대안
+
+  - file: p01-7-flow-work.png
+    kicker: 01-7 · 순서
+    layout: flow
+    title: "*회사 PC와 보안* 순서"
+    subtitle: 저자 정리입니다
+    steps:
+      - { icon: "🧐", title: 무엇을 올리나, desc: "*회사 정보·개인정보*인지", color: cyan, ex: "확인" }
+      - { icon: "📜", title: 규정 확인, desc: "*허용되는지*", color: amber, ex: "IT·보안 부서" }
+      - { icon: "✅", title: 허용되면, desc: "*필요한 만큼만*", color: emerald, ex: "가상 데이터 우선" }
+      - { icon: "🚫", title: 모르면, desc: "*올리지 않기*", color: red, ex: "안전 우선" }
+
+  - file: p01-8-comic-fix.png
+    kicker: 01-8 · 환경이 안 될 때
+    layout: comic
+    columns: 2
+    title: "*환경이 안 될 때* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 😱 ❌
+      bubbles:
+      - {who: 🐣, side: left, text: '*빨간 글씨*가 잔뜩 나와요!'}
+      caption: 당황
+    - color: cyan
+      scene: 👀 🔚
+      bubbles:
+      - {who: 🦊, side: right, text: '*마지막 줄*부터 읽어 봐.'}
+      caption: 마지막 줄
+    - color: emerald
+      scene: 1️⃣ 5️⃣
+      bubbles:
+      - {who: 🦊, side: right, text: '*이름 → 새 터미널 → 위치*를 차례로 확인해.'}
+      caption: 순서
+    - color: violet
+      scene: 📋 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*메시지를 복사*해 두고 도움받을게요.'}
+      caption: 기록
+
+  - file: p01-8-flow-fix.png
+    kicker: 01-8 · 순서
+    layout: flow
+    title: "*환경이 안 될 때* 순서"
+    subtitle: 저자 정리입니다
+    steps:
+      - { icon: "🔤", title: 명령 이름, desc: "*python / py / python3*", color: cyan, ex: "운영체제별" }
+      - { icon: "🔄", title: 새 터미널, desc: "*설치 직후*", color: emerald, ex: "PATH 반영" }
+      - { icon: "📁", title: 파일 위치, desc: "*그 폴더에서*", color: amber, ex: "ls·dir" }
+      - { icon: "✍️", title: 철자·따옴표, desc: "*그대로 옮기기*", color: violet, ex: "SyntaxError" }
+      - { icon: "📦", title: 패키지, desc: "*설치 여부*", color: red, ex: "ModuleNotFound" }

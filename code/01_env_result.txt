@@ -1,0 +1,26 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+
+$ python code/01_env_check.py
+파이썬 버전: 3.13.18
+운영체제: Linux
+실행 파일 위치가 있나요?: True
+
+$ python code/01_venv_check.py   (가상환경 밖)
+가상환경 안에서 실행 중: False
+
+$ python -m venv .venv  →  .venv 의 파이썬으로 code/01_venv_check.py (가상환경 안)
+가상환경 안에서 실행 중: True
+
+$ bash code/01_errors_demo.sh
+--- ① 없는 파일을 실행
+python3: can't open file '/tmp/tmp.MxJOKHrQG2/hello_nothing.py': [Errno 2] No such file or directory
+--- ② 따옴표를 닫지 않음
+  File "<string>", line 1
+    print("안녕
+          ^
+SyntaxError: unterminated string literal (detected at line 1)
+--- ③ 설치하지 않은 모듈을 가져옴
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import not_installed_module
+ModuleNotFoundError: No module named 'not_installed_module'
