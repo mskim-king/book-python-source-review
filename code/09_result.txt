@@ -1,0 +1,86 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+# 실행 위치: code 폴더 (cd code)
+
+$ python 09_stats.py
+행 수: 24
+합계: 404400
+평균: 16850
+중앙값: 15600.0
+최소·최대: 6000 35000
+평균: 12 → 176.7
+중앙값: 12 → 12.5
+
+$ python 09_group.py
+{'서울': 253500, '부산': 150900}
+{'펜': 152400, '노트': 252000}
+{'2026-01': 47200, '2026-02': 57800, '2026-03': 55300, '2026-04': 74300, '2026-05': 75400, '2026-06': 94400}
+Counter({'서울': 12, '부산': 12})
+2026-06
+
+$ python 09_table.py
+월               서울        부산        합계
+2026-01     29,500    17,700    47,200
+2026-02     35,400    22,400    57,800
+2026-03     35,300    20,000    55,300
+2026-04     46,000    28,300    74,300
+2026-05     48,300    27,100    75,400
+2026-06     59,000    35,400    94,400
+
+$ python 09_pandas.py
+3.0.5
+(24, 5)
+region
+부산    150900
+서울    253500
+Name: amount, dtype: int64
+region      부산     서울
+month                
+2026-01  17700  29500
+2026-02  22400  35400
+2026-03  20000  35300
+2026-04  28300  46000
+2026-05  27100  48300
+2026-06  35400  59000
+
+$ python 09_chart.py
+2026-01 ██████████ 47,200
+2026-02 ████████████ 57,800
+2026-03 ████████████ 55,300
+2026-04 ████████████████ 74,300
+2026-05 ████████████████ 75,400
+2026-06 ████████████████████ 94,400
+
+$ python 09_review.py
+2026-01   47,200 (기준 달)
+2026-02   57,800 (+22.5%)
+2026-03   55,300 (-4.3%)
+2026-04   74,300 (+34.4%)
+2026-05   75,400 (+1.5%)
+2026-06   94,400 (+25.2%)
+가장 좋았던 달: 2026-06 94,400
+
+$ python 09_review_bug.py
+2026-02 +18.3%
+2026-03 -4.5%
+
+$ bash 09_errors_demo.sh
+--- ① 빈 목록의 평균
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    statistics.mean([])
+    ~~~~~~~~~~~~~~~^^^^
+  File "/usr/local/lib/python3.13/statistics.py", line 490, in mean
+    raise StatisticsError('mean requires at least one data point')
+statistics.StatisticsError: mean requires at least one data point
+--- ② 지난달이 0인데 증가율을 구함
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    print((100 - 0) / 0 * 100)
+          ~~~~~~~~~~^~~
+ZeroDivisionError: division by zero
+--- ③ CSV에서 읽은 글자를 그대로 더함
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    print(sum(["10", "20"]))
+          ~~~^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'

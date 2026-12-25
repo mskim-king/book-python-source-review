@@ -1796,3 +1796,204 @@ diagrams:
       - { icon: "👀", title: "미리 보기?", desc: "*기본값 True*", ex: "복사 안 함", color: amber }
       - { icon: "📁", title: "복사", desc: "*copy2*", ex: "모두 통과했을 때만", color: emerald }
     note: "*직접 실행한 결과*만 싣습니다"
+
+  # ───────────── 09장 데이터 분석 ─────────────
+
+  - file: p09-1-comic-stats.png
+    kicker: 09-1 · 요약 통계 구하기
+    layout: comic
+    columns: 2
+    title: "*요약 통계 구하기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🔢 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '숫자가 *24개*예요. *한눈에* 보려면요?'}
+      caption: 질문
+    - color: cyan
+      scene: ➕ 📏
+      bubbles:
+      - {who: 🦊, side: right, text: '*합계, 평균, 중앙값*으로 *요약*해.'}
+      caption: 요약
+    - color: red
+      scene: 💥 1000
+      bubbles:
+      - {who: 🦊, side: right, text: '*튀는 값*이 있으면 *평균이 속아*.'}
+      caption: 주의
+    - color: emerald
+      scene: ⚖️ ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*중앙값도 함께* 볼게요!'}
+      caption: 습관
+
+  - file: p09-1-cards-stats.png
+    kicker: 09-1 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*평균*과 *중앙값*"
+    subtitle: 값 5개 + 튀는 값 1개
+    cards:
+      - { icon: "➕", title: "합계", desc: "*404,400*", ex: "전체 6개월", color: cyan }
+      - { icon: "📏", title: "평균", desc: "*16,850*", ex: "모두 더해 나눔", color: emerald }
+      - { icon: "🎯", title: "중앙값", desc: "*15,600*", ex: "가운데 값", color: amber }
+      - { icon: "💥", title: "튀는 값", desc: "*평균 12 → 176.7*", ex: "중앙값은 12 → 12.5", color: red }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p09-2-comic-group.png
+    kicker: 09-2 · 묶어 세기
+    layout: comic
+    columns: 2
+    title: "*묶어 세기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🗃️ ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '지역별, 상품별 *합계*를 한꺼번에요?'}
+      caption: 질문
+    - color: cyan
+      scene: 🧺 3
+      bubbles:
+      - {who: 🦊, side: right, text: '*defaultdict* 상자 *세 개*에 같이 더해.'}
+      caption: 집계
+    - color: emerald
+      scene: 🟰 404400
+      bubbles:
+      - {who: 🦊, side: right, text: '*다 더해서 전체와 맞는지* 꼭 봐.'}
+      caption: 확인
+    - color: violet
+      scene: 🏆 6월
+      bubbles:
+      - {who: 🐣, side: left, text: '*가장 큰 달*은 *6월*이네요!'}
+      caption: 발견
+
+  - file: p09-2-flow-group.png
+    kicker: 09-2 · 순서
+    layout: flow
+    title: "*묶어 세기*의 원리"
+    subtitle: monthly_sales.csv
+    steps:
+      - { icon: "📖", title: "행 읽기", desc: "*24행*", color: cyan, ex: "DictReader" }
+      - { icon: "🧺", title: "상자에 더하기", desc: "*지역·상품·월*", color: amber, ex: "+= amount" }
+      - { icon: "🟰", title: "전체와 비교", desc: "*253,500 + 150,900*", color: emerald, ex: "404,400" }
+      - { icon: "🏆", title: "가장 큰 것", desc: "*max(..., key=...)*", color: violet, ex: "6월 94,400" }
+
+  - file: p09-3-comic-table.png
+    kicker: 09-3 · 표로 보기
+    layout: comic
+    columns: 2
+    title: "*표로 보기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🧮 😵
+      bubbles:
+      - {who: 🐣, side: left, text: '숫자가 *줄줄이*라 *비교*가 어려워요.'}
+      caption: 문제
+    - color: cyan
+      scene: 📋 월×지역
+      bubbles:
+      - {who: 🦊, side: right, text: '*표*로 만들면 *한눈에* 보여.'}
+      caption: 표
+    - color: emerald
+      scene: 🐼 ❓
+      bubbles:
+      - {who: 🦊, side: right, text: '*pandas*는 *외부 도구*야. *필수는 아니야*.'}
+      caption: pandas
+    - color: red
+      scene: 📦 ⚠️
+      bubbles:
+      - {who: 🐣, side: left, text: '*설치는 공식 문서*로 *확인*하고 할게요.'}
+      caption: 주의
+
+  - file: p09-3-cards-table.png
+    kicker: 09-3 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*월 × 지역* 표"
+    subtitle: 합계는 항상 확인
+    cards:
+      - { icon: "🗓️", title: "1월", desc: "*47,200*", ex: "서울 29,500 부산 17,700", color: cyan }
+      - { icon: "🗓️", title: "6월", desc: "*94,400*", ex: "서울 59,000 부산 35,400", color: emerald }
+      - { icon: "🟰", title: "전체", desc: "*404,400*", ex: "합계 열을 더함", color: amber }
+      - { icon: "🐼", title: "pandas", desc: "*같은 값*", ex: "외부 패키지, 맛보기", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p09-4-comic-chart.png
+    kicker: 09-4 · 그래프 그리기 맛보기
+    layout: comic
+    columns: 2
+    title: "*그래프 그리기 맛보기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📈 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '숫자를 *그림*으로 보고 싶어요.'}
+      caption: 질문
+    - color: cyan
+      scene: █ ×
+      bubbles:
+      - {who: 🦊, side: right, text: '*글자를 곱해서* *막대*를 만들어 봐.'}
+      caption: 막대
+    - color: emerald
+      scene: 📐 ÷
+      bubbles:
+      - {who: 🦊, side: right, text: '*최댓값*으로 나눠 *비율*을 맞춰.'}
+      caption: 비율
+    - color: red
+      scene: 📏 ⚠️
+      bubbles:
+      - {who: 🐣, side: left, text: '*축*을 잘라 보이면 *과장*되겠네요.'}
+      caption: 주의
+
+  - file: p09-4-flow-chart.png
+    kicker: 09-4 · 순서
+    layout: flow
+    title: "*글자 막대그래프* 만드는 법"
+    subtitle: 값 ÷ 최댓값 × 20
+    steps:
+      - { icon: "🔝", title: "기준 정하기", desc: "*최댓값 94,400*", color: cyan, ex: "20칸이 됨" }
+      - { icon: "➗", title: "비율", desc: "*47,200 ÷ 94,400*", color: amber, ex: "0.5" }
+      - { icon: "✖️", title: "칸 수", desc: "*0.5 × 20 = 10*", color: emerald, ex: "round" }
+      - { icon: "🖨️", title: "그리기", desc: "*10칸 막대*", color: violet, ex: "█ 곱하기" }
+
+  - file: p09-5-comic-review.png
+    kicker: 09-5 · 소스 리뷰
+    layout: comic
+    columns: 2
+    title: "*소스 리뷰* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📉 +18.3%
+      bubbles:
+      - {who: 🐣, side: left, text: '*증가율*이 *계산기와 달라요*!'}
+      caption: 이상
+    - color: red
+      scene: ➗ 분모
+      bubbles:
+      - {who: 🦊, side: right, text: '*이번 달*로 나눴어. *지난달*이 *기준*이야.'}
+      caption: 원인
+    - color: cyan
+      scene: ✏️ previous
+      bubbles:
+      - {who: 🦊, side: right, text: '*total*을 *previous*로 고쳐.'}
+      caption: 수정
+    - color: emerald
+      scene: ✅ +22.5%
+      bubbles:
+      - {who: 🐣, side: left, text: '*+22.5%*가 나왔어요!'}
+      caption: 성공
+
+  - file: p09-5-flow-review.png
+    kicker: 09-5 · 순서
+    layout: flow
+    title: "*증가율* 계산 순서"
+    subtitle: 2월 예시
+    steps:
+      - { icon: "🔙", title: "지난달 기억", desc: "*previous = 47,200*", color: cyan, ex: "이전 달 값" }
+      - { icon: "➖", title: "차이", desc: "*57,800 − 47,200*", color: amber, ex: "10,600" }
+      - { icon: "➗", title: "지난달로 나눔", desc: "*÷ 47,200*", color: emerald, ex: "0.2246" }
+      - { icon: "💯", title: "퍼센트", desc: "*× 100 → +22.5%*", color: violet, ex: "소수 첫째 자리" }
