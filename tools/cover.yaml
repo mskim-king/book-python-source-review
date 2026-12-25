@@ -1,6 +1,5 @@
 # 표지 설정 — 수정 후 python tools/build_cover.py
-vol: 11
-series: AI 시대 일잘러 11부작
+series: 파이썬 입문 실습서
 title: "소스 리뷰로 배우는|*파이썬*"
 title_size: 104
 primary: emerald
