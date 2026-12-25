@@ -1595,3 +1595,204 @@ diagrams:
       - { icon: "🧹", title: "쉼표 지우기", desc: "*replace(콤마)*", color: cyan, ex: "문자 정리" }
       - { icon: "🛡️", title: "try·except", desc: "*abc는 건너뜀*", color: amber, ex: "목록에 기록" }
       - { icon: "✅", title: "결과", desc: "*4700, 건너뜀 abc*", color: emerald, ex: "확인" }
+
+  # ───────────── 08장 반복 업무 자동화 ─────────────
+
+  - file: p08-1-comic-rename.png
+    kicker: 08-1 · 파일 이름 일괄 정리
+    layout: comic
+    columns: 2
+    title: "*파일 이름 일괄 정리* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🗂️ 😵
+      bubbles:
+      - {who: 🐣, side: left, text: '파일 이름이 *제각각*이라 *찾기 힘들어요*.'}
+      caption: 문제
+    - color: cyan
+      scene: 👀 먼저
+      bubbles:
+      - {who: 🦊, side: right, text: '*미리 보기*로 *바뀔 이름*을 먼저 봐.'}
+      caption: 미리보기
+    - color: red
+      scene: ⚠️ 7개
+      bubbles:
+      - {who: 🦊, side: right, text: '이름이 *겹치면* *하나가 사라져*.'}
+      caption: 주의
+    - color: emerald
+      scene: 📁 복사
+      bubbles:
+      - {who: 🐣, side: left, text: '*새 폴더에 복사*하니 *원본도 안전*해요!'}
+      caption: 안전
+
+  - file: p08-1-flow-rename.png
+    kicker: 08-1 · 순서
+    layout: flow
+    title: "*이름 정리*의 안전한 순서"
+    subtitle: 08_rename.py
+    steps:
+      - { icon: "📋", title: "규칙 만들기", desc: "*clean(name)*", color: cyan, ex: "이름을 정리하는 함수" }
+      - { icon: "👀", title: "미리 보기", desc: "*원본 → 새 이름*", color: amber, ex: "아무것도 바꾸지 않음" }
+      - { icon: "🔎", title: "겹침 검사", desc: "*중복이면 중단*", color: red, ex: "덮어쓰기 방지" }
+      - { icon: "📁", title: "복사", desc: "*--apply*", color: emerald, ex: "새 폴더에만 복사" }
+
+  - file: p08-2-comic-sort.png
+    kicker: 08-2 · 폴더 정리하기
+    layout: comic
+    columns: 2
+    title: "*폴더 정리하기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📚 🌀
+      bubbles:
+      - {who: 🐣, side: left, text: '파일이 *한 폴더에 뒤섞였어요*.'}
+      caption: 문제
+    - color: cyan
+      scene: 🏷️ .txt
+      bubbles:
+      - {who: 🦊, side: right, text: '*확장자*를 보고 *묶음*을 정해.'}
+      caption: 규칙
+    - color: emerald
+      scene: 📁 복사
+      bubbles:
+      - {who: 🦊, side: right, text: '*미리 보기* 후 *복사*야. *원본은 그대로*.'}
+      caption: 안전
+    - color: violet
+      scene: 📊 5·2·1
+      bubbles:
+      - {who: 🐣, side: left, text: '*개수*도 *세어 보면* 안심돼요.'}
+      caption: 확인
+
+  - file: p08-2-cards-sort.png
+    kicker: 08-2 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*확장자*로 나눈 결과"
+    subtitle: 연습용 가짜 파일 8개
+    cards:
+      - { icon: "📄", title: "문서", desc: "*5개*", ex: "txt, md", color: cyan }
+      - { icon: "🖼️", title: "이미지", desc: "*2개*", ex: "png", color: emerald }
+      - { icon: "📊", title: "표", desc: "*1개*", ex: "csv", color: amber }
+      - { icon: "🧩", title: "기타", desc: "*0개*", ex: "모르는 확장자", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p08-3-comic-merge.png
+    kicker: 08-3 · CSV 합치기
+    layout: comic
+    columns: 2
+    title: "*CSV 합치기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📑📑 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: 'CSV가 *여러 개*예요. *하나로* 합치고 싶어요.'}
+      caption: 문제
+    - color: cyan
+      scene: 🔍 머리글
+      bubbles:
+      - {who: 🦊, side: right, text: '먼저 *머리글이 같은지* 봐.'}
+      caption: 확인
+    - color: emerald
+      scene: ➕ source
+      bubbles:
+      - {who: 🦊, side: right, text: '*어느 파일* 행인지 *칸*을 더해.'}
+      caption: source
+    - color: violet
+      scene: ✅ 6행
+      bubbles:
+      - {who: 🐣, side: left, text: '*3 + 3 = 6행*이 모였어요!'}
+      caption: 성공
+
+  - file: p08-3-flow-merge.png
+    kicker: 08-3 · 순서
+    layout: flow
+    title: "*CSV 합치기*의 순서"
+    subtitle: sales_*.csv
+    steps:
+      - { icon: "🔍", title: "머리글 확인", desc: "*같은지 비교*", color: red, ex: "다르면 멈춤" }
+      - { icon: "📥", title: "행 모으기", desc: "*rows에 추가*", color: cyan, ex: "원본은 읽기만" }
+      - { icon: "🏷️", title: "source 칸", desc: "*파일 이름*", color: amber, ex: "출처 표시" }
+      - { icon: "💾", title: "새 파일", desc: "*merged.csv*", color: emerald, ex: "머리글은 한 번" }
+
+  - file: p08-4-comic-report.png
+    kicker: 08-4 · 텍스트 보고서 자동으로 만들기
+    layout: comic
+    columns: 2
+    title: "*텍스트 보고서 자동으로 만들기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📋 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '숫자를 *보고서 글*로 만들고 싶어요.'}
+      caption: 질문
+    - color: cyan
+      scene: 🔽 sorted
+      bubbles:
+      - {who: 🦊, side: right, text: '*sorted*로 *큰 순서*를 만들어.'}
+      caption: 정렬
+    - color: emerald
+      scene: 🔢 :,
+      bubbles:
+      - {who: 🦊, side: right, text: '*:,* 로 *천 단위 쉼표*를 붙여.'}
+      caption: 모양
+    - color: red
+      scene: 👀 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*보내기 전*에 *사람이 확인*할게요.'}
+      caption: 확인
+
+  - file: p08-4-flow-report.png
+    kicker: 08-4 · 순서
+    layout: flow
+    title: "*보고서*가 만들어지는 순서"
+    subtitle: 월간 매출 (가상)
+    steps:
+      - { icon: "📖", title: "읽기", desc: "*CSV 두 개*", color: cyan, ex: "원본은 읽기만" }
+      - { icon: "➕", title: "합계", desc: "*상품별 totals*", color: emerald, ex: "87900" }
+      - { icon: "🔽", title: "정렬", desc: "*큰 순서*", color: amber, ex: "sorted(key, reverse)" }
+      - { icon: "📝", title: "글로 쓰기", desc: "*report.txt*", color: violet, ex: "f-문자열로 모양 맞춤" }
+
+  - file: p08-5-comic-safe.png
+    kicker: 08-5 · 자동화 안전수칙
+    layout: comic
+    columns: 2
+    title: "*자동화 안전수칙* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 💥 100개
+      bubbles:
+      - {who: 🐣, side: left, text: '*잘못*하면 *파일 100개*가 한꺼번에요?'}
+      caption: 걱정
+    - color: cyan
+      scene: 📋 5
+      bubbles:
+      - {who: 🦊, side: right, text: '*복사 → 미리 보기 → 덮어쓰기 금지*야.'}
+      caption: 수칙
+    - color: emerald
+      scene: 🛡️ dry
+      bubbles:
+      - {who: 🦊, side: right, text: '*기본값을 미리 보기*로 두면 *안전*해.'}
+      caption: dry_run
+    - color: violet
+      scene: 📝 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*기록*도 *남길게요*!'}
+      caption: 기록
+
+  - file: p08-5-cards-safe.png
+    kicker: 08-5 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*safe_copy*의 검사 순서"
+    subtitle: 위에서 아래로
+    cards:
+      - { icon: "📄", title: "원본 있나?", desc: "*없으면 알림*", ex: "원본 없음", color: cyan }
+      - { icon: "🚫", title: "이미 있나?", desc: "*있으면 건너뜀*", ex: "덮어쓰기 방지", color: red }
+      - { icon: "👀", title: "미리 보기?", desc: "*기본값 True*", ex: "복사 안 함", color: amber }
+      - { icon: "📁", title: "복사", desc: "*copy2*", ex: "모두 통과했을 때만", color: emerald }
+    note: "*직접 실행한 결과*만 싣습니다"

@@ -1,0 +1,103 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+# 실행 위치: code 폴더 (cd code). 매번 practice_out 폴더가 없는 상태에서 처음 실행한 결과입니다.
+
+$ python 08_rename.py
+미리보기 Report 최종 (1).txt → report_최종_1.txt
+미리보기 Report 최종.txt → report_최종.txt
+미리보기 notes.md → notes.md
+미리보기 photo 01.png → photo_01.png
+미리보기 photo 02.png → photo_02.png
+미리보기 report FINAL.txt → report_final.txt
+미리보기 sales Jan.csv → sales_jan.csv
+미리보기 메모 .txt → 메모.txt
+실제로는 아무것도 바꾸지 않았습니다. 적용하려면 --apply
+
+$ python 08_rename.py --apply
+복사 Report 최종 (1).txt → report_최종_1.txt
+복사 Report 최종.txt → report_최종.txt
+복사 notes.md → notes.md
+복사 photo 01.png → photo_01.png
+복사 photo 02.png → photo_02.png
+복사 report FINAL.txt → report_final.txt
+복사 sales Jan.csv → sales_jan.csv
+복사 메모 .txt → 메모.txt
+완료: 8 개 (원본 8 개는 그대로)
+
+$ python 08_rename_bug.py
+원본: 8 개 → 결과: 7 개
+
+$ python 08_sort.py
+미리보기 문서 ← Report 최종 (1).txt
+미리보기 문서 ← Report 최종.txt
+미리보기 문서 ← notes.md
+미리보기 이미지 ← photo 01.png
+미리보기 이미지 ← photo 02.png
+미리보기 문서 ← report FINAL.txt
+미리보기 표 ← sales Jan.csv
+미리보기 문서 ← 메모 .txt
+{'문서': 5, '이미지': 2, '표': 1}
+
+$ python 08_sort.py --apply
+복사 문서 ← Report 최종 (1).txt
+복사 문서 ← Report 최종.txt
+복사 문서 ← notes.md
+복사 이미지 ← photo 01.png
+복사 이미지 ← photo 02.png
+복사 문서 ← report FINAL.txt
+복사 표 ← sales Jan.csv
+복사 문서 ← 메모 .txt
+{'문서': 5, '이미지': 2, '표': 1}
+
+$ python 08_merge.py
+파일 2 개, 데이터 행 6 개
+product,qty,price,source
+펜,7,1200,sales_feb.csv
+노트,8,3500,sales_feb.csv
+지우개,20,500,sales_feb.csv
+펜,10,1200,sales_jan.csv
+노트,5,3500,sales_jan.csv
+가방,1,12000,sales_jan.csv
+
+
+$ python 08_report.py
+[월간 매출 보고서 (가상 데이터)]
+------------------------
+노트        45,500원
+펜         20,400원
+가방        12,000원
+지우개       10,000원
+------------------------
+합계        87,900원
+
+
+$ python 08_safe.py
+미리보기
+복사함
+이미 있음(건너뜀)
+원본 없음
+
+$ bash 08_errors_demo.sh
+--- ① 없는 원본을 복사
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    shutil.copy("data/없는파일.csv", "practice_out/x.csv")
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/shutil.py", line 428, in copy
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/shutil.py", line 260, in copyfile
+    with open(src, 'rb') as fsrc:
+         ~~~~^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/없는파일.csv'
+--- ② 파일 자리에 폴더 경로를 줌
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    open("data", encoding="utf-8")
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+IsADirectoryError: [Errno 21] Is a directory: 'data'
+--- ③ 머리글 이름이 틀림
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    print(row["가격"])
+          ~~~^^^^^^^^
+KeyError: '가격'
