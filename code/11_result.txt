@@ -1,0 +1,84 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+# 실행 위치: code 폴더 (cd code). 위험해 보이는 샘플(samples/ai_cleanup_sample.txt)은 실행하지 않고 읽기만 했습니다.
+
+$ python 11_request.py
+[목적] 월별 매출 CSV에서 상품별 합계를 구하는 파이썬 스크립트
+[입력] data/monthly_sales.csv (칸: month, region, product, qty, amount)
+[출력] 상품별 합계를 화면에 출력. 파일은 만들지 않기
+[지켜야 할 것]
+ - 표준 라이브러리만 사용
+ - 원본 파일은 읽기만 하고 수정·삭제하지 않기
+ - 인터넷 접속과 외부 프로그램 실행 없이
+ - 키·비밀번호는 코드에 쓰지 않기
+[설명 요청] 초보자가 읽을 수 있게 한 줄씩 주석을 달고, 위험할 수 있는 동작이 있으면 알려 주기
+
+$ python 11_check.py
+입력                    초안                    고친 코드
+정상 [80, 90, 100]      90.0                  90.0
+빈 목록 []               ZeroDivisionError     None
+글자 섞임 ['80', 90]      TypeError             TypeError
+
+$ python 11_diff.py
+--- 초안
++++ 고친 코드
+@@ -1,3 +1,11 @@
+-# AI가 처음 써 준 코드 (초안)
++# 점검 후 고친 코드
+ def average(scores):
+-    return sum(scores) / len(scores)
++    """점수 목록의 평균을 돌려줍니다. 비어 있으면 None."""
++    numbers = []
++    for s in scores:
++        if isinstance(s, bool) or not isinstance(s, (int, float)):
++            raise TypeError(f"숫자가 아닌 값: {s!r}")
++        numbers.append(s)
++    if not numbers:
++        return None
++    return sum(numbers) / len(numbers)
+
+$ python 11_scan.py samples/ai_cleanup_sample.txt
+  7번째 줄 [키 노출] 키처럼 보이는 글자
+      → 질문: 코드에 키가 적혀 있다. 환경 변수로 바꿀 수 있나?
+ 14번째 줄 [삭제] os.remove()
+      → 질문: 무엇을 지우나? 복사본·미리 보기가 있나?
+ 18번째 줄 [이동·이름 변경] shutil.move()
+      → 질문: 원본이 사라지지 않나? 이름이 겹치면?
+ 19번째 줄 [삭제] shutil.rmtree()
+      → 질문: 무엇을 지우나? 복사본·미리 보기가 있나?
+ 20번째 줄 [프로그램 실행] os.system()
+      → 질문: 누가 넣은 글자를 실행하나? 꼭 필요한가?
+ 26번째 줄 [외부 전송 가능] urllib.request.Request()
+      → 질문: 무엇을 어디로 보내나? 허락된 곳인가?
+ 27번째 줄 [외부 전송 가능] urllib.request.urlopen()
+      → 질문: 무엇을 어디로 보내나? 허락된 곳인가?
+ 31번째 줄 [프로그램 실행] eval()
+      → 질문: 누가 넣은 글자를 실행하나? 꼭 필요한가?
+합계: 8 개
+
+$ python 11_scan.py skill_demo/scripts/summarize.py
+위험 신호를 찾지 못했습니다. (그래도 사람이 읽어야 합니다)
+합계: 0 개
+
+$ python 11_review_fixed.py
+미리보기 Report 최종 (1).txt → txt/Report 최종 (1).txt
+미리보기 Report 최종.txt → txt/Report 최종.txt
+미리보기 notes.md → md/notes.md
+미리보기 photo 01.png → png/photo 01.png
+미리보기 photo 02.png → png/photo 02.png
+미리보기 report FINAL.txt → txt/report FINAL.txt
+미리보기 sales Jan.csv → csv/sales Jan.csv
+미리보기 메모 .txt → txt/메모 .txt
+건너뜀(사람이 확인): ['임시.tmp']
+복사한 개수: 0
+
+$ python 11_review_fixed.py --apply
+복사 Report 최종 (1).txt → txt/Report 최종 (1).txt
+복사 Report 최종.txt → txt/Report 최종.txt
+복사 notes.md → md/notes.md
+복사 photo 01.png → png/photo 01.png
+복사 photo 02.png → png/photo 02.png
+복사 report FINAL.txt → txt/report FINAL.txt
+복사 sales Jan.csv → csv/sales Jan.csv
+복사 메모 .txt → txt/메모 .txt
+건너뜀(사람이 확인): ['임시.tmp']
+복사한 개수: 8

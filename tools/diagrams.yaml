@@ -2198,3 +2198,207 @@ diagrams:
       - { icon: "📖", title: "읽기만", desc: "*CSV 한 칸*", color: emerald, ex: "원본 유지" }
       - { icon: "🧮", title: "계산", desc: "*합계·평균·상위*", color: amber, ex: "딕셔너리로 모음" }
       - { icon: "📤", title: "내보내기", desc: "*결과 stdout, 로그 stderr*", color: violet, ex: "실패는 종료 코드 1" }
+
+  # ───────────── 11장 AI가 짠 코드 리뷰하기 ─────────────
+
+  - file: p11-1-comic-ask.png
+    kicker: 11-1 · AI에게 코드를 시키는 요청 틀
+    layout: comic
+    columns: 2
+    title: "*AI에게 코드를 시키는 요청 틀* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 💬 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: 'AI에게 *어떻게* 부탁해야 *안전*해요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📝 5칸
+      bubbles:
+      - {who: 🦊, side: right, text: '*목적·입력·출력·조건·설명*을 적어.'}
+      caption: 틀
+    - color: red
+      scene: 🚫 원본
+      bubbles:
+      - {who: 🦊, side: right, text: '*원본은 읽기만*, *인터넷 없이*라고 *미리* 적어.'}
+      caption: 조건
+    - color: emerald
+      scene: 🔐 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*개인정보·키*는 *안 붙여 넣을게요*.'}
+      caption: 주의
+
+  - file: p11-1-cards-ask.png
+    kicker: 11-1 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*요청 틀*의 다섯 칸"
+    subtitle: 11_request.py
+    cards:
+      - { icon: "🎯", title: "목적", desc: "*무엇을 만들지*", ex: "한 문장", color: cyan }
+      - { icon: "📥", title: "입력", desc: "*파일·칸 이름*", ex: "가짜 값 예시", color: emerald }
+      - { icon: "📤", title: "출력", desc: "*화면 또는 새 파일*", ex: "원본은 건드리지 않기", color: amber }
+      - { icon: "🚧", title: "지켜야 할 것", desc: "*읽기만, 인터넷 없이*", ex: "안전 조건", color: red }
+      - { icon: "📖", title: "설명 요청", desc: "*한 줄씩 주석*", ex: "위험한 동작 알려 주기", color: violet }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p11-2-comic-checklist.png
+    kicker: 11-2 · AI 코드 리뷰 점검표
+    layout: comic
+    columns: 2
+    title: "*AI 코드 리뷰 점검표* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🤖 😌
+      bubbles:
+      - {who: 🐣, side: left, text: 'AI가 준 코드니까 *믿고* 써도 되죠?'}
+      caption: 질문
+    - color: cyan
+      scene: 📋 10
+      bubbles:
+      - {who: 🦊, side: right, text: '*점검표 열 가지*로 *확인*하고 써.'}
+      caption: 점검
+    - color: red
+      scene: 🈳 💥
+      bubbles:
+      - {who: 🦊, side: right, text: '*빈 목록*을 넣었더니 *멈췄어*.'}
+      caption: 허점
+    - color: emerald
+      scene: 📝 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*점검 기록*도 *남길게요*!'}
+      caption: 기록
+
+  - file: p11-2-flow-checklist.png
+    kicker: 11-2 · 순서
+    layout: flow
+    title: "*AI 코드 점검*의 흐름"
+    subtitle: 실행하기 전에
+    steps:
+      - { icon: "👀", title: "읽기", desc: "*한 줄씩 설명*", color: cyan, ex: "모르면 되묻기" }
+      - { icon: "🚨", title: "위험 찾기", desc: "*삭제·키·전송·실행*", color: red, ex: "다음 쪽" }
+      - { icon: "🧪", title: "작게 실행", desc: "*빈 값·이상한 값*", color: amber, ex: "8번" }
+      - { icon: "🧮", title: "직접 계산", desc: "*결과 비교*", color: emerald, ex: "9번" }
+
+  - file: p11-3-comic-risky.png
+    kicker: 11-3 · 위험한 코드 알아보기
+    layout: comic
+    columns: 2
+    title: "*위험한 코드 알아보기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🚨 6
+      bubbles:
+      - {who: 🐣, side: left, text: 'AI 코드에서 *꼭 볼 것*이 뭐예요?'}
+      caption: 질문
+    - color: red
+      scene: 🗑️🔑📤
+      bubbles:
+      - {who: 🦊, side: right, text: '*삭제·키·전송·실행*을 *먼저* 봐.'}
+      caption: 신호
+    - color: cyan
+      scene: 🔎 ast
+      bubbles:
+      - {who: 🦊, side: right, text: '*실행 없이 읽는 도우미*도 있어. *보조*야.'}
+      caption: 도우미
+    - color: emerald
+      scene: 🧑‍🏫 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*사람이 읽는 게 먼저*네요.'}
+      caption: 원칙
+
+  - file: p11-3-cards-risky.png
+    kicker: 11-3 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*여섯 가지 위험 신호*"
+    subtitle: 실행하지 않고 읽기
+    cards:
+      - { icon: "🗑️", title: "삭제", desc: "*remove, rmtree*", ex: "복사해서 미리 보기 먼저", color: red }
+      - { icon: "📦", title: "이동·이름 변경", desc: "*move*", ex: "원본이 사라질 수 있음", color: amber }
+      - { icon: "⚙️", title: "프로그램 실행", desc: "*os.system, eval*", ex: "누가 넣은 글자인가", color: violet }
+      - { icon: "📤", title: "외부 전송", desc: "*urllib*", ex: "무엇을 어디로", color: cyan }
+      - { icon: "🔑", title: "키 노출", desc: "*코드에 글자로*", ex: "환경 변수로", color: emerald }
+      - { icon: "✍️", title: "쓰기 모드", desc: "*open w*", ex: "덮어쓰기 주의", color: amber }
+    note: "*직접 실행한 결과*만 싣습니다"
+
+  - file: p11-4-comic-compare.png
+    kicker: 11-4 · AI 코드 고쳐 보기
+    layout: comic
+    columns: 2
+    title: "*AI 코드 고쳐 보기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📉 []
+      bubbles:
+      - {who: 🐣, side: left, text: '*빈 목록*에서 *멈춰요*.'}
+      caption: 문제
+    - color: cyan
+      scene: 🔁 같은 입력
+      bubbles:
+      - {who: 🦊, side: right, text: '*고친 뒤*에도 *같은 입력*으로 돌려 봐.'}
+      caption: 비교
+    - color: emerald
+      scene: ➕➖
+      bubbles:
+      - {who: 🦊, side: right, text: '*+*와 *-*로 *바뀐 줄*을 읽어.'}
+      caption: diff
+    - color: violet
+      scene: ✅ 90.0
+      bubbles:
+      - {who: 🐣, side: left, text: '*정상 결과*는 *그대로*네요.'}
+      caption: 확인
+
+  - file: p11-4-flow-compare.png
+    kicker: 11-4 · 순서
+    layout: flow
+    title: "*전후 비교*의 순서"
+    subtitle: ai_average → fixed
+    steps:
+      - { icon: "📝", title: "불합격 적기", desc: "*빈 목록에서 멈춤*", color: red, ex: "한 문장" }
+      - { icon: "🔧", title: "고치기", desc: "*그 부분만*", color: amber, ex: "한 번에 한 가지" }
+      - { icon: "🔁", title: "다시 실행", desc: "*같은 입력*", color: cyan, ex: "정상 결과도 확인" }
+      - { icon: "➕", title: "diff 읽기", desc: "*바뀐 줄 확인*", color: emerald, ex: "+와 -" }
+
+  - file: p11-5-comic-review.png
+    kicker: 11-5 · 소스 리뷰
+    layout: comic
+    columns: 2
+    title: "*소스 리뷰* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🤖 🗑️📤
+      bubbles:
+      - {who: 🐣, side: left, text: 'AI 코드가 *지우고 보내기*까지 해요!'}
+      caption: 발견
+    - color: red
+      scene: 🔍 7줄
+      bubbles:
+      - {who: 🦊, side: right, text: '*위험 신호*를 *줄별*로 찾아 *질문*해.'}
+      caption: 점검
+    - color: cyan
+      scene: 📁 복사
+      bubbles:
+      - {who: 🦊, side: right, text: '*복사*와 *미리 보기*로 *고쳐*.'}
+      caption: 수정
+    - color: emerald
+      scene: ✅ 8개
+      bubbles:
+      - {who: 🐣, side: left, text: '*원본*은 *그대로*, *복사 8개*!'}
+      caption: 성공
+
+  - file: p11-5-flow-review.png
+    kicker: 11-5 · 순서
+    layout: flow
+    title: "*AI 코드 점검*의 다섯 걸음"
+    subtitle: ai_cleanup_sample.txt
+    steps:
+      - { icon: "🔎", title: "신호 찾기", desc: "*삭제·전송·키·실행*", color: red, ex: "실행하지 않고 읽기" }
+      - { icon: "📖", title: "한 줄씩", desc: "*무슨 일을 하나*", color: cyan, ex: "질문 목록" }
+      - { icon: "🔧", title: "안전하게 고치기", desc: "*복사·미리 보기*", color: amber, ex: "지우기·전송 제거" }
+      - { icon: "👀", title: "미리 보기", desc: "*복사 0개*", color: emerald, ex: "그다음 --apply" }

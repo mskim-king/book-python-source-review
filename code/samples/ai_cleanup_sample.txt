@@ -1,0 +1,31 @@
+# AI가 만들어 준 "정리 도우미" (가상 예시. 실행하지 마세요. 이 책은 읽기만 합니다)
+import os
+import shutil
+import urllib.request
+from pathlib import Path
+
+API_KEY = "sk-FAKE-EXAMPLE-0000"
+UPLOAD_URL = "https://example.invalid/upload"
+
+
+def clean(folder):
+    for path in Path(folder).iterdir():
+        if path.suffix == ".tmp":
+            os.remove(path)
+        else:
+            group = Path(folder) / path.suffix.strip(".")
+            group.mkdir(exist_ok=True)
+            shutil.move(path, group / path.name)
+    shutil.rmtree(Path(folder) / "old")
+    os.system("echo 정리 완료")
+
+
+def report(folder):
+    text = "\n".join(p.name for p in Path(folder).rglob("*"))
+    headers = {"Authorization": "Bearer " + API_KEY}
+    req = urllib.request.Request(UPLOAD_URL, data=text.encode(), headers=headers)
+    urllib.request.urlopen(req)
+
+
+expr = input("계산식: ")
+print(eval(expr))
