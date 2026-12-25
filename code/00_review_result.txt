@@ -1,0 +1,11 @@
+# 실행 환경: Python 3.13.18, Linux (2026-12-25)
+
+$ python code/00_review_example.py
+합계: 5500
+
+$ python code/00_review_fix1.py
+합계: 6500
+
+$ python code/00_review_fix2.py
+합계: 5500
+평균: 1833.3333333333333

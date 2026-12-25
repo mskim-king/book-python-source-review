@@ -6,4 +6,96 @@ theme:
   secondary: amber
   style: fun
 
-diagrams: []
+diagrams:
+
+  # ───────────── 00장 시작하기 전에 ─────────────
+  - file: p00-1-comic-promise.png
+    kicker: 00-1 · 이 책의 약속
+    layout: comic
+    columns: 2
+    title: "*외우지 말고* 먼저 읽어 봐요 — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 😵 📜
+      bubbles:
+      - {who: 🐣, side: left, text: '문법을 *다 외워야* 하나요?'}
+      caption: 막막
+    - color: emerald
+      scene: 👀 🧩
+      bubbles:
+      - {who: 🦊, side: right, text: '*짧은 코드*를 먼저 읽어 봐.'}
+      caption: 읽기 먼저
+    - color: cyan
+      scene: ▶️ ✅
+      bubbles:
+      - {who: 🦊, side: right, text: '책의 결과는 *직접 실행한 것*만이야.'}
+      caption: 실행한 결과
+    - color: red
+      scene: 🛡️ 🔑
+      bubbles:
+      - {who: 🐣, side: left, text: '*키와 개인정보*는 코드에 안 쓸게요.'}
+      caption: 안전하게
+
+  - file: p00-1-cards-promise.png
+    kicker: 00-1 · 약속 네 가지
+    layout: cards
+    columns: 2
+    title: "이 책의 *약속 네 가지*"
+    subtitle: 처음부터 끝까지 지킵니다
+    cards:
+      - { icon: "👀", title: 읽기 먼저, desc: "*짧은 코드*를\n*먼저 읽고* 고치기", ex: "소스 리뷰", color: emerald }
+      - { icon: "▶️", title: 실행한 결과만, desc: "*직접 돌려 본*\n*출력만 싣기*", ex: "버전·운영체제 표시", color: cyan }
+      - { icon: "📖", title: 도구는 확인, desc: "*설치·편집기는*\n*공식 문서로*", ex: "못 한 건 표시", color: amber }
+      - { icon: "🛡️", title: 안전하게, desc: "*키·개인정보·*\n*삭제 주의*", ex: "복사본부터", color: red }
+
+  - file: p00-2-comic-review-way.png
+    kicker: 00-2 · 소스 리뷰
+    layout: comic
+    columns: 2
+    title: "*한 줄씩* 읽고 하나만 고쳐요 — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📄 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '코드가 *암호문* 같아요.'}
+      caption: 막막
+    - color: cyan
+      scene: 🔍 1️⃣
+      bubbles:
+      - {who: 🦊, side: right, text: '*한 줄씩*, 끝나면 뭐가 달라졌는지 봐.'}
+      caption: 한 줄씩
+    - color: emerald
+      scene: ✏️ ▶️
+      bubbles:
+      - {who: 🦊, side: right, text: '값 *하나만* 고쳐서 결과를 비교해.'}
+      caption: 하나만 고치기
+    - color: violet
+      scene: 💬 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*한 문장*으로 설명할 수 있어요!'}
+      caption: 내 말로
+
+  - file: p00-2-flow-review-way.png
+    kicker: 00-2 · 다섯 단계
+    layout: flow
+    title: "*소스 리뷰* 다섯 단계"
+    subtitle: 읽기 → 짐작 → 결과 → 고치기 → 설명
+    steps:
+      - { icon: "👀", title: 훑기, desc: "*무슨 일*을\n하는 코드인지", color: cyan, ex: "1단계" }
+      - { icon: "🔍", title: 한 줄씩, desc: "*줄이 끝나면*\n*무엇이 달라졌나*", color: emerald, ex: "2단계" }
+      - { icon: "▶️", title: 결과 보기, desc: "*짐작과*\n*같은가*", color: amber, ex: "3단계" }
+      - { icon: "✏️", title: 하나만 고치기, desc: "*값 하나*만\n바꿔 보기", color: violet, ex: "4단계" }
+      - { icon: "💬", title: 내 말로, desc: "*한두 문장*으로\n설명하기", color: red, ex: "5단계" }
+
+  - file: p00-2-flow-trace.png
+    kicker: 00-2 · 합계가 쌓이는 순서
+    layout: flow
+    title: "*합계*가 쌓이는 순서"
+    subtitle: 가격을 하나씩 꺼내 더합니다 (가상 데이터)
+    steps:
+      - { icon: "0️⃣", title: 시작, desc: "*total*은\n0으로 시작", color: cyan, ex: "total = 0" }
+      - { icon: "1️⃣", title: 첫 번째, desc: "*1200*을\n더함", color: emerald, ex: "total = 1200" }
+      - { icon: "2️⃣", title: 두 번째, desc: "*3500*을\n더함", color: amber, ex: "total = 4700" }
+      - { icon: "3️⃣", title: 세 번째, desc: "*800*을\n더함", color: violet, ex: "total = 5500" }
